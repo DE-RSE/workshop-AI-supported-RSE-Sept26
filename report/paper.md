@@ -230,9 +230,16 @@ In the free-text feedback, respondents noted that some more guidance with the ma
 
 #### B2: Hands-on MCP, SKILL.md and RAG: Enhancing AI agents
 
-This 90-minute session was attended by roughly 25 participants and focused on how to use Model Context Protocol and Skills in a research software engineering context.
+This 90-minute session was attended by roughly 25 participants and focused on how to use Model Context Protocol (MCP) and Skills in a research software engineering context.
 
+First, the architecture and purpose of an MCP was introduced. Examples were given for MCP use in research, and then participants connected their own agentic coding tools to an MCP.
 
+This was followed by a hands-on exercise about developing an own MCP. An example script was given that mocks research workflows, and this script was transformed stepwise into MCP tool calls that the agent could then use. Participants were asked to execute the research workflow without and with the MCP and compare usability and reproducibility.
+
+This was followed by a short introduction of the skill anatomy and purpose, with some examples. Participants the created a custom skill for the MCP repository.
+The session also introduced the connection to RAG and how skills and MCP complement each other.
+
+Most of the participants could follow the instructions and tasks, though some had some problems connecting their model to an MCP. Unfortunately, while the MCP is standardized, the way the agentic coding tools connect to it is not; presenters provided set-up instructions for the most common coding tools, but it was still a source of confusion. Questions during the sessions mostly centered on when to use an MCP, when to use a Skill, when to decide for one or the other, and the role of context management. The tasks were deliberately long, with the intent of getting participants started and then they could complete them and their learning at their own time. All materials are available on GitHub\cite{mcp-skill-repo1,mcp-skill-repo2,mcp-skill-repo3} and indico\cite{confident2026airse}.
 
 ### Day 2: Sessions A3, A4, B3, B4
 
