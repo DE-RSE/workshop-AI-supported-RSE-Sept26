@@ -113,6 +113,119 @@ What you will do:
 In this session, we explore practical experiences with agentic coding in the context of research software development at the TIB - Leibniz Information Centre for Science and Technology. Through real-world examples, we demonstrate how agentic approaches support the full development lifecycle, from rapid prototyping to production-ready feature implementation. Topics include agents, agent instructions, MCPs, skills, etc. We will share our experiences regarding workflows, challenges, and best practices for integrating agentic coding into research-driven software projects. Finally, we will explore how the recent developments in agentic coding have already reshaped our workflows and are likely to do so even more in the future.
 8. **[B4] From Code Generation to Control: Engineering Reliable Software with AI** (Edwin Carreno, Maxim Scheremetjew): AI-assisted development increases productivity by accelerating code generation; however, it introduces uncertainty in quality, control, and accountability, particularly as large volumes of generated artifacts exceed human capacity for effective review. Without principled integration, these risks can undermine software reliability. This hands-on session introduces a unified, constraint-driven and verification-oriented workflow for integrating AI across the Software Development Life Cycle, grounded in explicit separation of human-critical and AI-supported activities and in the principle that AI-generated artifacts must be validated against formalized requirements prior to integration. Participants will apply techniques for requirement-driven validation, traceability enforcement, and stage-wise verification, ensuring that human oversight governs critical decisions while AI supports generation. The session delivers a reproducible and systematic framework for leveraging AI while preserving reliability, accountability, and engineering rigor.
 
+# Practical experiences
+
+## Keynote talks
+
+### The Ethical Dimensions of Employing AI-based Technologies (Hermann Diebel-Fischer, ScaDS.AI Dresden/Leipzig and TU Dresden)
+
+
+### How are scientists adopting AI coding tools? (Elle O’Brien, University of Michigan)
+
+
+### Integrated Science Environments: Usability in HPC as the Final Frontier (Lars Quentin, GWDG)
+
+
+### Software rights in times of AI (Tobias Schlauch, DLR)
+
+
+### Insecure by design? A human-centric security perspective on AI-assisted software development (Magdalena Glas)
+
+
+
+## Hands-on sessions
+
+### Day 1: Sessions A1, A2, B1, B2
+
+> [!WARNING]
+> **TODO:** This section needs to be written.
+
+#### A1: Building Software by Talking to AI - and Making It Run Faster
+
+> [!WARNING]
+> **TODO:** This section needs to be written.
+
+#### A2: Gemini as a Coding Assistant and Debugging Collaborator Using AMERH Framework
+
+> [!WARNING]
+> **TODO:** This section needs to be written.
+
+#### B1: Quality Assurance in the Age of AI
+
+> [!WARNING]
+> **TODO:** This section needs to be written.
+
+#### B2: Hands-on MCP, SKILL.md and RAG: Enhancing AI agents
+
+This 90-minute session was attended by roughly 25 participants and focused on how to use Model Context Protocol (MCP) and Skills in a research software engineering context.
+
+First, the architecture and purpose of an MCP was introduced. Examples were given for MCP use in research, and then participants connected their own agentic coding tools to an MCP.
+
+This was followed by a hands-on exercise about developing an own MCP. An example script was given that mocks research workflows, and this script was transformed stepwise into MCP tool calls that the agent could then use. Participants were asked to execute the research workflow without and with the MCP and compare usability and reproducibility.
+
+This was followed by a short introduction of the skill anatomy and purpose, with some examples. Participants the created a custom skill for the MCP repository.
+The session also introduced the connection to RAG and how skills and MCP complement each other.
+
+Most of the participants could follow the instructions and tasks, though some had some problems connecting their model to an MCP. Unfortunately, while the MCP is standardized, the way the agentic coding tools connect to it is not; presenters provided set-up instructions for the most common coding tools, but it was still a source of confusion. Questions during the sessions mostly centered on when to use an MCP, when to use a Skill, when to decide for one or the other, and the role of context management. The tasks were deliberately long, with the intent of getting participants started and then they could complete them and their learning at their own time. All materials are available on GitHub\cite{mcp-skill-repo1,mcp-skill-repo2,mcp-skill-repo3} and indico\cite{confident2026airse}.
+
+### Day 2: Sessions A3, A4, B3, B4
+
+#### A3: AI Declaration Format and AI agent skills for Research Software Engineering
+
+About 20 participants joined this session about how to document AI contributions in the software development process. The AI declaration format was introduced\cite{aidecl}, and participants set up the required yaml files in their own repos using both the CLI and the web tool. Further, the Research software engineering agent skills were introduced, installed and tested by the participants\cite{rseng-skills}. The session allowed some time for discussion about the vocabulary and options of the AI declaration format.
+
+#### A4: Vibe Coding: A Useful Science Tool
+
+> [!WARNING]
+> **TODO:** This section needs to be written.
+
+#### B3: Semantic Search using LLMs
+
+> [!WARNING]
+> **TODO:** This section needs to be written.
+
+#### B4: From Code Generation to Control: Engineering Reliable Software with AI
+
+> [!WARNING]
+> **TODO:** To be reviewed and completed by co-authors.
+
+> [!WARNING]
+> **TODO:** Citation keys are placeholders, add new citation entries to paper.bib and reference them in the text.
+
+The 90-minute session was attended by approximately 15–20 participants, who engaged actively and raised numerous questions.
+
+Based on the participants' backgrounds and experience levels reported in the pre-workshop survey, we designed two exercises, one for beginners and one for advanced participants; both are publicly available on GitHub \cite{TODO-exercises}.
+
+The session was structured in three parts: a 10-minute introductory presentation, a 75-minute hands-on exercise in which participants applied the concepts presented, and a 5-minute wrap-up. The presentation was well received but took longer than planned (approximately 15–20 minutes), which reduced the time available for the exercise. The exercise was designed to fit within 75 minutes, assuming that participants would set up their development environment and software project before the workshop. Participants were reminded of this requirement by email two weeks in advance, verbally during the workshop kick-off on day 1, on the session pad \cite{gwdg2026b4pad}, and in the exercise instructions, which were also shared in advance.
+
+Nevertheless, most participants had not completed the setup beforehand, which cost them at least 10 minutes. Consequently, most participants did not complete the exercise within the allotted time, as also reflected in the post-workshop survey (see Section TODO). Anticipating this, we provided solutions and explanations for both exercises so that participants could continue working independently after the session. For future workshops, we will provide more detailed setup instructions and allocate time for a guided setup at the beginning of the session.
+
+Although the exercises were designed to be tool-agnostic, some steps, such as project planning, took longer than expected. Response times depend strongly on the chosen model and its reasoning effort. Future exercises should therefore include recommendations on suitable models and effort levels, and their timing should account for these differences.
+
+Costs were not addressed during the session, as GWDG \cite{gwdg} provided participants with free access to Chat-AI \cite{gwdg2026chatai}, a service hosted on the Academic Cloud that offers a selection of models with different capabilities \cite{gwdg2026chataimodels}. Since token budgets in many research groups are limited, future workshops could include guidance on estimating and reducing the costs of AI-assisted development.
+
+# Core discussions and outcomes
+[notes for each session]
+
+# Retrospective and recommendations
+Repeat the event with updated state-of-the-art, continue with community engagement, make it longer?
+
+
+# Metadata
+
+AI use in the preparation of the manuscript:
+AI was used for proofreading and discussing concepts, and for the evaluation of the demographic and feedback data.
+
+Competing interests
+
+funding
+
+acknowledgements
+
+# Conclusions 
+
+
+# Appendix
 
 ## Participant demographics
 
@@ -198,102 +311,3 @@ The additional overall feedback for overall satisfaction was again very positive
 Caption: Additional feedback questions for day 1.
 
 In the free-text feedback, respondents noted that some more guidance with the materials would have helped, and more time with walkthroughs presenting the solutions. Respondents liked the teaching material and resources that were provided.
-
-# Practical experiences
-
-## Keynote talks
-
-> [!WARNING]
-> **TODO:** This section needs to be written.
-
-## Hands-on sessions
-
-### Day 1: Sessions A1, A2, B1, B2
-
-> [!WARNING]
-> **TODO:** This section needs to be written.
-
-#### A1: Building Software by Talking to AI - and Making It Run Faster
-
-> [!WARNING]
-> **TODO:** This section needs to be written.
-
-#### A2: Gemini as a Coding Assistant and Debugging Collaborator Using AMERH Framework
-
-> [!WARNING]
-> **TODO:** This section needs to be written.
-
-#### B1: Quality Assurance in the Age of AI
-
-> [!WARNING]
-> **TODO:** This section needs to be written.
-
-#### B2: Hands-on MCP, SKILL.md and RAG: Enhancing AI agents
-
-This 90-minute session was attended by roughly 25 participants and focused on how to use Model Context Protocol (MCP) and Skills in a research software engineering context.
-
-First, the architecture and purpose of an MCP was introduced. Examples were given for MCP use in research, and then participants connected their own agentic coding tools to an MCP.
-
-This was followed by a hands-on exercise about developing an own MCP. An example script was given that mocks research workflows, and this script was transformed stepwise into MCP tool calls that the agent could then use. Participants were asked to execute the research workflow without and with the MCP and compare usability and reproducibility.
-
-This was followed by a short introduction of the skill anatomy and purpose, with some examples. Participants the created a custom skill for the MCP repository.
-The session also introduced the connection to RAG and how skills and MCP complement each other.
-
-Most of the participants could follow the instructions and tasks, though some had some problems connecting their model to an MCP. Unfortunately, while the MCP is standardized, the way the agentic coding tools connect to it is not; presenters provided set-up instructions for the most common coding tools, but it was still a source of confusion. Questions during the sessions mostly centered on when to use an MCP, when to use a Skill, when to decide for one or the other, and the role of context management. The tasks were deliberately long, with the intent of getting participants started and then they could complete them and their learning at their own time. All materials are available on GitHub\cite{mcp-skill-repo1,mcp-skill-repo2,mcp-skill-repo3} and indico\cite{confident2026airse}.
-
-### Day 2: Sessions A3, A4, B3, B4
-
-#### A3: AI Declaration Format and AI agent skills for Research Software Engineering
-
-> [!WARNING]
-> **TODO:** This section needs to be written.
-
-#### A4: Vibe Coding: A Useful Science Tool
-
-> [!WARNING]
-> **TODO:** This section needs to be written.
-
-#### B3: Semantic Search using LLMs
-
-> [!WARNING]
-> **TODO:** This section needs to be written.
-
-#### B4: From Code Generation to Control: Engineering Reliable Software with AI
-
-> [!WARNING]
-> **TODO:** To be reviewed and completed by co-authors.
-
-> [!WARNING]
-> **TODO:** Citation keys are placeholders, add new citation entries to paper.bib and reference them in the text.
-
-The 90-minute session was attended by approximately 15–20 participants, who engaged actively and raised numerous questions.
-
-Based on the participants' backgrounds and experience levels reported in the pre-workshop survey, we designed two exercises, one for beginners and one for advanced participants; both are publicly available on GitHub \cite{TODO-exercises}.
-
-The session was structured in three parts: a 10-minute introductory presentation, a 75-minute hands-on exercise in which participants applied the concepts presented, and a 5-minute wrap-up. The presentation was well received but took longer than planned (approximately 15–20 minutes), which reduced the time available for the exercise. The exercise was designed to fit within 75 minutes, assuming that participants would set up their development environment and software project before the workshop. Participants were reminded of this requirement by email two weeks in advance, verbally during the workshop kick-off on day 1, on the session pad \cite{gwdg2026b4pad}, and in the exercise instructions, which were also shared in advance.
-
-Nevertheless, most participants had not completed the setup beforehand, which cost them at least 10 minutes. Consequently, most participants did not complete the exercise within the allotted time, as also reflected in the post-workshop survey (see Section TODO). Anticipating this, we provided solutions and explanations for both exercises so that participants could continue working independently after the session. For future workshops, we will provide more detailed setup instructions and allocate time for a guided setup at the beginning of the session.
-
-Although the exercises were designed to be tool-agnostic, some steps, such as project planning, took longer than expected. Response times depend strongly on the chosen model and its reasoning effort. Future exercises should therefore include recommendations on suitable models and effort levels, and their timing should account for these differences.
-
-Costs were not addressed during the session, as GWDG \cite{gwdg} provided participants with free access to Chat-AI \cite{gwdg2026chatai}, a service hosted on the Academic Cloud that offers a selection of models with different capabilities \cite{gwdg2026chataimodels}. Since token budgets in many research groups are limited, future workshops could include guidance on estimating and reducing the costs of AI-assisted development.
-
-# Core discussions and outcomes
-[notes for each session]
-
-# Retrospective and recommendations
-Repeat the event with updated state-of-the-art, continue with community engagement, make it longer?
-
-
-# Metadata
-
-AI use in the preparation of the manuscript:
-AI was used for proofreading and discussing concepts, and for the evaluation of the demographic and feedback data.
-
-Competing interests
-
-funding
-
-acknowledgements
-
-# Conclusions 
