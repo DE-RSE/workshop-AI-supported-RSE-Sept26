@@ -168,7 +168,7 @@ First, the architecture and purpose of an MCP was introduced. Examples were give
 In the subsequent hands-on exercise, participants developed their own MCP server. Starting from an example script that mocks a research workflow, they transformed the script step by step into MCP tools that the agent could call. Participants then executed the research workflow with and without the MCP server and compared the two approaches in terms of usability and reproducibility.
 
 Next, the anatomy and purpose of skills were introduced with several examples, and participants created a custom skill for the MCP server repository.
-The session also introduced the connection to RAG and how skills and MCP complement each other.
+The session also outlined how skills and MCP servers complement each other and how both relate to retrieval-augmented generation (RAG).
 
 Most of the participants could follow the instructions and tasks, though some had some problems connecting their model to an MCP. Unfortunately, while the MCP is standardized, the way the agentic coding tools connect to it is not; presenters provided set-up instructions for the most common coding tools, but it was still a source of confusion. Questions during the sessions mostly centered on when to use an MCP, when to use a Skill, when to decide for one or the other, and the role of context management. The tasks were deliberately long, with the intent of getting participants started and then they could complete them and their learning at their own time. All materials are available on GitHub\cite{mcp-skill-repo1,mcp-skill-repo2,mcp-skill-repo3} and indico\cite{confident2026airse}.
 
