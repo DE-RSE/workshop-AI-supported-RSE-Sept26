@@ -81,7 +81,7 @@ The program was structured around tangible and quantitative topics, such as prac
 With the experience levels given in the registration, this fit quite well as roughly half rated their level as "Beginner" and the other half as "Advanced". In the **A** sessions, the basics how to use coding agents and different workflows were presented, where in **B**, software verification, validation, and agent customization were shown with the help of hands-on examples. All materials are available online\cite{hifis2026workshop}. [Should this be moved to zenodo, how long will it persist?]. The keynote talks were also recorded and are available at []. Below listed are the keynote talks and hands-on sessions together with their abstracts and links.
 
 
-## Keynote talks and abstracts
+## Keynote talks 
  
 1. **The Ethical Dimensions of Employing AI-based Technologies** (Hermann Diebel-Fischer, ScaDS.AI Dresden/Leipzig and TU Dresden): Since generative AI has entered the stage, many things have changed.
 This change, however, does not come for free. While using AI-based technologies for software development, coding, code review, and testing does seem to make these processes more efficient, we must bear in mind that outsourcing activities which formerly were done mainly by humans will affect important areas: trustworthiness, reliability, and responsibility. In my talk, I will discuss the ethics of relying on AI tools and the possible consequences that may arise from the employment of AI tools in software engineering.
@@ -93,6 +93,8 @@ HPC usability and explore how artificial intelligence can streamline experiment 
 
 
 ## Hands-on sessions
+
+**Here we need a general summary instead.**
 
 
 1. **[A1] Building Software by Talking to AI - and Making It Run Faster** (Jaison Lewis, Anja Gerbes, GWDG): This joint workshop brings together two complementary perspectives on AI-assisted software development: building software from scratch using natural language, and optimising existing code using LLM-powered performance analysis. The first session introduces complete beginners to agentic coding using Opencode and SAIA. Participants will learn to direct an AI agent using plain language, plan a project with a reasoning model, and leave with a fully structured project ready to build — no coding experience required. The second session introduces PASCIT (Performance Analysis and Source Code Instrumentation Toolsuite), a framework that uses LLMs to profile, instrument, and automatically optimise research software. Participants will analyse real computational kernels, generate and compare optimised code, and run closed-loop auto-optimisation with hardware performance counters — gaining measurable, empirically validated speedups within the session. Together, the two sessions cover the full arc of modern AI-assisted software work: from describing an idea in plain language and scaffolding a project, to profiling and optimising the code that results. Participants leave with practical experience of both workflows and a clear picture of how AI tools can support researchers and developers at every stage of the software lifecycle.
@@ -116,6 +118,8 @@ In this session, we explore practical experiences with agentic coding in the con
 # Practical experiences
 
 ## Keynote talks
+
+**I would include the practical experiences or discussion topics above in the introduction of the keynote sessions.**
 
 ### The Ethical Dimensions of Employing AI-based Technologies (Hermann Diebel-Fischer, ScaDS.AI Dresden/Leipzig and TU Dresden)
 
@@ -204,12 +208,17 @@ Although the exercises were designed to be tool-agnostic, some steps, such as pr
 
 Costs were not addressed during the session, as GWDG \cite{gwdg} provided participants with free access to Chat-AI \cite{gwdg2026chatai}, a service hosted on the Academic Cloud that offers a selection of models with different capabilities \cite{gwdg2026chataimodels}. Since token budgets in many research groups are limited, future workshops could include guidance on estimating and reducing the costs of AI-assisted development.
 
-# Core discussions and outcomes
-[notes for each session]
+# Participant demographics and feedback
 
-# Retrospective and recommendations
+**Here we need a general summary.**
+
+# Emerging best practices
+
+# Key outcomes and recommendations
+
 Repeat the event with updated state-of-the-art, continue with community engagement, make it longer?
 
+# Outlook and future initiatives
 
 # Metadata
 
@@ -221,9 +230,6 @@ Competing interests
 funding
 
 acknowledgements
-
-# Conclusions 
-
 
 # Appendix
 
