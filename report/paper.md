@@ -163,7 +163,7 @@ In this session, we explore practical experiences with agentic coding in the con
 
 This 90-minute session was attended by roughly 25 participants and focused on how to use Model Context Protocol (MCP) and Skills in a research software engineering context.
 
-First, the architecture and purpose of an MCP was introduced. Examples were given for MCP use in research, and then participants connected their own agentic coding tools to an MCP.
+The session began with an introduction to the architecture and purpose of MCP servers, illustrated by examples from research. Participants then connected their own agentic coding tools to an MCP server.
 
 In the subsequent hands-on exercise, participants developed their own MCP server. Starting from an example script that mocks a research workflow, they transformed the script step by step into MCP tools that the agent could call. Participants then executed the research workflow with and without the MCP server and compared the two approaches in terms of usability and reproducibility.
 
