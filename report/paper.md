@@ -176,7 +176,7 @@ Most participants were able to follow the instructions and complete the tasks, a
 
 #### A3: AI Declaration Format and AI agent skills for Research Software Engineering
 
-Approximately 20 participants attended this session on documenting AI contributions in the software development process. After an introduction to the AI Declaration Format \cite{aidecl}, participants created the required YAML files in their own repositories using both the command-line interface (CLI) and the web tool. The Research Software Engineering agent skills \cite{rseng-skills} were then introduced, and participants installed and tested them. The session concluded with a discussion of the vocabulary and options of the AI Declaration Format.
+Approximately 20 participants attended this session on documenting AI contributions in the software development process. After an introduction to the AI Declaration Format \cite{aidecl}, participants created the required YAML files in their own repositories using both the command-line interface (CLI) and the web tool. The Research Software Engineering agent skills \cite{diblen2026rseng} were then introduced, and participants installed and tested them. The session concluded with a discussion of the vocabulary and options of the AI Declaration Format.
 
 #### A4: Vibe Coding: A Useful Science Tool
 
