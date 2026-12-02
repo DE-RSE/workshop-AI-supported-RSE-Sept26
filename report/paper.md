@@ -213,6 +213,27 @@ In the free-text feedback, respondents noted that some more guidance with the ma
 > [!WARNING]
 > **TODO:** This section needs to be written.
 
+#### A1: Building Software by Talking to AI - and Making It Run Faster
+
+> [!WARNING]
+> **TODO:** This section needs to be written.
+
+#### A2: Gemini as a Coding Assistant and Debugging Collaborator Using AMERH Framework
+
+> [!WARNING]
+> **TODO:** This section needs to be written.
+
+#### B1: Quality Assurance in the Age of AI
+
+> [!WARNING]
+> **TODO:** This section needs to be written.
+
+#### B2: Hands-on MCP, SKILL.md and RAG: Enhancing AI agents
+
+This 90-minute session was attended by roughly 25 participants and focused on how to use Model Context Protocol and Skills in a research software engineering context.
+
+
+
 ### Day 2: Sessions A3, A4, B3, B4
 
 #### A3: AI Declaration Format and AI agent skills for Research Software Engineering
