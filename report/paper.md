@@ -238,7 +238,7 @@ Costs were not addressed during the session, as GWDG \cite{gwdg} provided partic
   - Use code documentation to help your agent understand the code and its purpose
   - Use code comments to help your agent understand the code and its purpose
   - Let the agent document all steps of the development process, including the reasoning behind decisions, to ensure reproducibility and transparency; this is also good for your own understanding and for future developers and for the agent itself, as it can use this information to continue the development process at a later time
-  - Check software package dependencies, as the agent may have installed fake packages (package hallucinations) with vulnerabilities or malicious code, or may have used outdated packages with known vulnerabilities
+  - Check software package dependencies, as the agent may have installed fake packages (package hallucinations \cite{arxiv250119012}, \cite{usenix-package-hallucinations}) with vulnerabilities or malicious code, or may have used outdated packages with known vulnerabilities
 - Understand the limits of your agent:
   - Lack of context, coherence or relevance, context poisoning
   - Varying quality and accuracy depending on provider, model, agentic coding tool, provider settings and harness settings that you have no access to
