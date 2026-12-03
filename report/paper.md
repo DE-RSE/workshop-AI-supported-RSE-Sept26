@@ -232,12 +232,26 @@ Costs were not addressed during the session, as GWDG \cite{gwdg} provided partic
   - Ask for test suggestions including edge cases, negative testing, mocking
   - Request suggestions for code improvements
   - Use meaningful names to help your agent understand your code better
+- Understand the limits of your agent:
+  - Lack of context, coherence or relevance, context poisoning
+  - Varying quality and accuracy depending on provider, model, agentic coding tool, provider settings and harness settings that you have no access to
+  - Hallucinations: Makes up non-existing content or duplicates existing content
+  - Limited creativity (only what is in training data, cutting-edge or non-standard procedures do not receive great suggestions)
+  - Interpretability and explainability can be sometimes lacking
+  - You still need to understand code and requirements to write code - and be good at it if you want to write good code
 
 
 
 # Key outcomes and recommendations
 
-Repeat the event with updated state-of-the-art, continue with community engagement, make it longer?
+In this workshop, we did not touch on agentic AI criticism and we are also deliberately not doing it in the report. There is much that can be said about training models on open-source repositories and then selling the result back to the community. However, we are faced with the paradigm shift introduced by agentic AI, especially in the knowledge-based domains that provided a lot of the training data. There is no way around this, and we somehow have to attain a responsible and sustainable way of incorporating these tools into research and research software engineering practices.
+
+Therefore, we held this workshop in September and are now providing the summary for the broader community. One of the key outcomes are the best practice suggestions that emerged as an amalgamate of the community experiences, and that are here provided as a base for further development.
+Another output are documents and teaching materials, that can be incorporated in future courses; and insights into how to teach this subject: A combination of theory and hands-on provides the necessary skills to use agentic AI.
+The workshop also showed that there is still some divergence in how RSEs and researchers use these tools, however it is converging more and more towards Claude Code and general agentic use.
+
+One issue that needs clarification is the copyright of AI-generated code.
+In the future, we would like to repeat the event with updated content, and extend the time alloted to the workshop to allow more direct hands-on interactions.
 
 # Outlook and future initiatives
 
