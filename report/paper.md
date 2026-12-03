@@ -214,6 +214,27 @@ Costs were not addressed during the session, as GWDG \cite{gwdg} provided partic
 
 # Emerging best practices
 
+- Back to the roots: 
+  - Requirements engineering: Good specifications lead to better results
+  - Software validation: Validation, both in terms of the technical and scientific validity, are key
+  - Software verification: Verification ensures technical correctness - how to do if AI writes both code and tests?
+- Providing structured and standardized content:
+  - Structured prompts: Global and project-specific `agent.md` files and project-specific agent documentation (the latter maintained together with the code)
+  - Structured procedures and procedural knowledge: Skills and MCP for task-specific instructions and tools, that are maintained (together with the code or in their own repo)
+- Use planning, documenting the plan and maintaining the plan to keep the changes structured, preferably in small steps and on task
+  - Don’t let the agent write long stretches of code, always little pieces to make sure to stay on the task (“vibe coding”, handing over complete control to agent)
+  - Do not create slop: unnecessarily lengthy or complicated code 
+- Maintaining RSE skills and understanding of the codebase:
+  - Ask to have code explained and to give reasons why this implementation is better than others or what would be alternatives
+  - Be ready to explain your implementation and why you did it like that
+- Software security, maintainability and extensibility:
+  - Ask to have code critically reviewed in aspects of correctness, tests, security, performance, reliability, maintainability, design, compatibility … and use new contexts for each review
+  - Ask for test suggestions including edge cases, negative testing, mocking
+  - Request suggestions for code improvements
+  - Use meaningful names to help your agent understand your code better
+
+
+
 # Key outcomes and recommendations
 
 Repeat the event with updated state-of-the-art, continue with community engagement, make it longer?
