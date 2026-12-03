@@ -221,17 +221,24 @@ Costs were not addressed during the session, as GWDG \cite{gwdg} provided partic
 - Providing structured and standardized content:
   - Structured prompts: Global and project-specific `agent.md` files and project-specific agent documentation (the latter maintained together with the code)
   - Structured procedures and procedural knowledge: Skills and MCP for task-specific instructions and tools, that are maintained (together with the code or in their own repo)
+  - Use skills to harness your AI agents
 - Use planning, documenting the plan and maintaining the plan to keep the changes structured, preferably in small steps and on task
   - Don’t let the agent write long stretches of code, always little pieces to make sure to stay on the task (“vibe coding”, handing over complete control to agent)
   - Do not create slop: unnecessarily lengthy or complicated code 
 - Maintaining RSE skills and understanding of the codebase:
   - Ask to have code explained and to give reasons why this implementation is better than others or what would be alternatives
   - Be ready to explain your implementation and why you did it like that
+  - Keep your RSEngs well-trained around AI topics and coding
 - Software security, maintainability and extensibility:
   - Ask to have code critically reviewed in aspects of correctness, tests, security, performance, reliability, maintainability, design, compatibility … and use new contexts for each review
   - Ask for test suggestions including edge cases, negative testing, mocking
   - Request suggestions for code improvements
   - Use meaningful names to help your agent understand your code better
+  - Use version control and commit messages to help your agent understand the code history
+  - Use code documentation to help your agent understand the code and its purpose
+  - Use code comments to help your agent understand the code and its purpose
+  - Let the agent document all steps of the development process, including the reasoning behind decisions, to ensure reproducibility and transparency; this is also good for your own understanding and for future developers and for the agent itself, as it can use this information to continue the development process at a later time
+  - Check software package dependencies, as the agent may have installed fake packages (package hallucinations) with vulnerabilities or malicious code, or may have used outdated packages with known vulnerabilities
 - Understand the limits of your agent:
   - Lack of context, coherence or relevance, context poisoning
   - Varying quality and accuracy depending on provider, model, agentic coding tool, provider settings and harness settings that you have no access to
@@ -239,8 +246,35 @@ Costs were not addressed during the session, as GWDG \cite{gwdg} provided partic
   - Limited creativity (only what is in training data, cutting-edge or non-standard procedures do not receive great suggestions)
   - Interpretability and explainability can be sometimes lacking
   - You still need to understand code and requirements to write code - and be good at it if you want to write good code
+  - Check software licenses, as the agent may have used packages with incompatible licenses or may have violated license terms
+- Research data protection:
+  - Do not use sensitive data in prompts, as it is sent to the provider and may be used for training
+  - Use local models or local agentic coding tools if you need to work with sensitive data
+  - Consider using GWDG Academic Cloud service for AI coding, which is hosted in Germany and does not use the data for training
+  - Use mock data or synthetic data for testing and debugging, if you need to work with sensitive data
+- Transparency:
+  - Use the AI Declaration Format within your project \cite{aidecl}
+
+> [!NOTE]
+> **Suggestion:** One way of structuring the best practices would be a table view. We should also number these, which makes each practice citable on its own.
+
+| No | Practice | Level[^1] | Basis[^2] |
+| -- | -- | -- | -- |
+| BP1 | Review generated code as untrusted contributions | Individual | C, E |
+| BP2 | Keep your RSEngs well trained around AI topics and coding| Institution | C |
+| BP3 | Use skills to harness your AI agents | Individual | - |
+| BP4 | Do not use sensitive data in prompts | Individual | C |
+| BP5 | Use local models or local agentic coding tools if you need to work with sensitive data | Individual | C |
+| BP6 | Consider using GWDG Academic Cloud service for AI coding and sensitive data handling | Institution | C |
+| BP7 | Use mock data or synthetic data, if you need to work with sensitive data | Individual | C |
+| BP8 | Let the agent document all steps of the development process | Project | C |
+| BP9 | Use the AI Declaration Format within your project | Project | C, L |
+| BP10 | Check software licenses, as the agent may have used packages with incompatible licenses or may have violated license terms | Project | C, E |
 
 
+[^1]: We group the practices by the level at which they apply: 1) the individual researcher, 2) the project or team, and 3) the institution.
+
+[^2]: We indicate the basis for each practice using three levels: (C) Consensus: broad agreement among participants in discussion, with no substantive objections recorded. (E) Experience: observed repeatedly during the hands-on exercises or reported by several participants from their own projects. (L) Literature: supported by published studies or established software-engineering guidance.
 
 # Key outcomes and recommendations
 
