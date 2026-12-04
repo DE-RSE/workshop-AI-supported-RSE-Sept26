@@ -156,8 +156,24 @@ In this session, we explore practical experiences with agentic coding in the con
 
 #### B1: Quality Assurance in the Age of AI
 
-> [!WARNING]
-> **TODO:** This section needs to be written.
+TThe session was attended by approximately 22 participants and lasted 90 minutes, focusing on the verification of AI-assisted software development.
+
+Three key questions in the AI era are explored: (1) Are we building the product right? (2) What changes when we move from coding ourselves to using coding agents? and (3) What is different between verifying classical software and verifying agentic software? Discussions centred on testing and auditability.
+
+The session opened with a three-part introduction to provide context for the hands-on exercises: (i) agentic AI, including its applications, context and harness engineering, and agent architecture; (ii) similarities and differences between LLMs and human users; and (iii) fundamental concepts of software quality assurance.
+
+The software quality segment highlighted how AI coding agents shift verification targets and primary toolsets compared with traditional software development. The discussion drew on both academic literature and contributors' practical experiences. Three verification techniques were selected for the hands-on exercises: (i) test-driven development (TDD), (ii) behaviour-driven development (BDD), and (iii) LLM-as-a-judge.
+
+Participants chose one of three exercises:
+
+1. **TDD for simulation code**: Explore how to improve an agent's fidelity through verifiable, incremental goals.
+2. **BDD for a simulation application**: Learn how to structure intent and translate requirements into testable, executable specifications.
+3. **Building a verifier for a skill-based agentic bug-fixing workflow**: Apply established testing methods and LLMs to verify an agentic harness element.
+
+Participants were required to prepare their AI agent harness (e.g. Claude, Codex, or Pi) in advance. All exercises and their solutions are available on GitHub \cite{qainai}.
+
+The session concluded with an open discussion in which participants shared their experiences and challenges in verifying AI-assisted software development. Key themes included the shift in focus from code to requirements and specifications, its potential impact on the joy of coding, and the need for best practices in behaviour-driven development (BDD), which is not yet widely adopted.
+
 
 #### B2: Hands-on MCP, SKILL.md and RAG: Enhancing AI agents
 
