@@ -146,8 +146,24 @@ In this session, we explore practical experiences with agentic coding in the con
 
 #### A1: Building Software by Talking to AI - and Making It Run Faster
 
-> [!WARNING]
-> **TODO:** This section needs to be written.
+The 90-minute hands-on session comprised two parts: (i) building software through natural-language interactions with two AI agents (Mistral and GLM), through OpenCode and SAIA; and (ii) profiling, instrumenting, and automatically optimising research software using PASCIT, an AI-powered performance engineering toolkit. The session was attended by approximately **??** participants.
+
+The first part introduced participants to vibe coding, agentic coding, the core development loop, and key safety practices: working in small steps, using scoped prompts, committing frequently, and maintaining human review. The development environment was preconfigured in a JupyterHub-hosted container, so participants only needed their SAIA API keys.
+
+The hands-on exercise of this part focused on building MyBoard, a persistent task management application using only HTML, CSS, and JavaScript. The application was designed to allow users to add, complete, and delete tasks, store them in local storage, and restore them after refreshing the page.
+
+Participants first used Mistral to explore requirements and assumptions, identify potential design issues, and clarify key decisions before coding. Mistral was then tasked with translating these decisions into a concise `SPEC.md` file covering the project's purpose, features, non-features, data, UI flow, and acceptance criteria. It also created the folder structure and files specified in the document, including short placeholder comments. Git was used to create checkpoints throughout the development process.
+
+Next, participants used GLM to implement the application in three incremental phases: (1) building the application shell and empty state, (2) implementing task creation and deletion, and (3) adding controls to toggle task completion while persisting the state in local storage.
+
+The exercise also provided practical experience in communicating issues to AI models and testing application behaviour rather than focusing on code volume.
+
+The second part introduced PASCIT (Performance Analysis and Source Code Instrumentation Toolsuite), covering its key features, underlying workflow, and practical examples. Hands-on exercises covered three research computing applications: matrix multiplication, 3D stencil computations, and FFT convolution.
+
+All workshop materials are available on GWDG \cite{a1saia}.
+
+> [!NOTE]
+> **TODO:** Add one or two sentences about how participants did in the session. I did not attend this session, so I cannot comment on this.
 
 #### A2: Gemini as a Coding Assistant and Debugging Collaborator Using AMERH Framework
 
@@ -156,8 +172,25 @@ In this session, we explore practical experiences with agentic coding in the con
 
 #### B1: Quality Assurance in the Age of AI
 
-> [!WARNING]
-> **TODO:** This section needs to be written.
+The session was attended by approximately 22 participants and lasted 90 minutes, focusing on the verification of AI-assisted software development.
+
+Three key questions in the AI era are explored: (1) Are we building the product right? (2) What changes when we move from coding ourselves to using coding agents? and (3) What is different between verifying classical software and verifying agentic software? Discussions centred on testing and auditability.
+
+The session opened with a three-part introduction to provide context for the hands-on exercises: (i) agentic AI, including its applications, context and harness engineering, and agent architecture; (ii) similarities and differences between LLMs and human users; and (iii) fundamental concepts of software quality assurance.
+
+The software quality segment highlighted how AI coding agents shift verification targets and primary toolsets compared with traditional software development. The discussion drew on both academic literature and contributors' practical experiences. Three verification techniques were selected for the hands-on exercises: (i) test-driven development (TDD), (ii) behaviour-driven development (BDD), and (iii) LLM-as-a-judge.
+
+Participants chose one of three exercises with a tiny Python project that solves a nonlinear ordinary differential equation (ODE),
+simulating population dynamics:
+
+1. **TDD for simulation code**: Explore how to improve an agent's fidelity through verifiable, incremental goals.
+2. **BDD for a simulation application**: Learn how to structure intent and translate requirements into testable, executable specifications.
+3. **Building a verifier for a skill-based agentic bug-fixing workflow**: Apply established testing methods and LLMs to verify an agentic harness element.
+
+Participants were required to prepare their AI agent harness (e.g. Claude, Codex, or Pi) in advance. All exercises and their solutions are available on GitHub \cite{qainai}.
+
+The session concluded with an open discussion in which participants shared their experiences and challenges in verifying AI-assisted software development. Key themes included the shift in focus from code to requirements and specifications, its potential impact on the joy of coding, and the need for best practices in behaviour-driven development (BDD), which is not yet widely adopted. The discussion also sparked further conversations throughout the workshop, with presenters receiving questions about verification libraries and techniques, as well as the long-term relevance and sustainability of the presented approaches.
+
 
 #### B2: Hands-on MCP, SKILL.md and RAG: Enhancing AI agents
 
