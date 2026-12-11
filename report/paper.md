@@ -167,8 +167,18 @@ All workshop materials are available on GWDG \cite{a1saia}.
 
 #### A2: Gemini as a Coding Assistant and Debugging Collaborator Using AMERH Framework
 
-> [!WARNING]
-> **TODO:** This section needs to be written.
+In this session, the contributor introduced AMERH (Ask, Museful, Evaluate, React, and Chain/ Refine), a structured framework for developing effective prompts and optimizing interactions with generative AI models \cite{eman202510.0006}. The framework is grounded in Vygotsky’s Zone of Proximal Development (ZPD).
+
+Each principle was explained using examples of weak and effective prompts:
+
+* **Ask**: Formulate a clear initial question or instruction to establish the primary task.
+* **Museful**: Incorporate seven essential elements into the prompt: persona/profession, situation, intent, concept, audience, restrictions, and task. Additional advanced elements were also discussed.
+* **Evaluate**: Critically assess prompts for potential bias and evaluate AI-generated responses for factual accuracy, completeness, and overlooked counterarguments.
+* **React**: Identify gaps, errors, and ambiguities in AI responses and provide specific, constructive feedback to guide the model towards the intended outcome.
+* **Chain/Refine**: *Chain* involves using the output of one step as the input for the next, creating a coherent sequence of interactions. *Refine* focuses on improving the clarity, structure, and style of an existing draft without changing its fundamental objective.
+
+> [!NOTE]
+> **TODO:** Sebastian please write one or two sentences about how participants did in the session. I did not attend this session, so I cannot comment on this.
 
 #### B1: Quality Assurance in the Age of AI
 
