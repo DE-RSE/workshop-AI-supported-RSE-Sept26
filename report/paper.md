@@ -314,7 +314,11 @@ Costs were not addressed during the session, as GWDG \cite{gwdg} provided partic
 In this workshop, we did not touch on agentic AI criticism and we are also deliberately not doing it in the report. There is much that can be said about training models on open-source repositories and then selling the result back to the community. However, we are faced with the paradigm shift introduced by agentic AI, especially in the knowledge-based domains that provided a lot of the training data. There is no way around this, and we somehow have to attain a responsible and sustainable way of incorporating these tools into research and research software engineering practices.
 
 Therefore, we held this workshop in September and are now providing the summary for the broader community. One of the key outcomes are the best practice suggestions that emerged as an amalgamate of the community experiences, and that are here provided as a base for further development.
+
 Another output are documents and teaching materials, that can be incorporated in future courses; and insights into how to teach this subject: A combination of theory and hands-on provides the necessary skills to use agentic AI.
+
+The workshop also highlighted the importance of providing opportunities for continued community dialogue and knowledge exchange. Such platforms are particularly valuable given the ongoing discussions around establishing standardized approaches to the effective, responsible, and efficient use of AI.
+
 The workshop also showed that there is still some divergence in how RSEs and researchers use these tools, however it is converging more and more towards Claude Code and general agentic use.
 
 One issue that needs clarification is the copyright of AI-generated code.
