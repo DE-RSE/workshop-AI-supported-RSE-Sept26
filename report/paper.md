@@ -255,6 +255,7 @@ Costs were not addressed during the session, as GWDG \cite{gwdg} provided partic
   - Structured prompts: Global and project-specific `agent.md` files and project-specific agent documentation (the latter maintained together with the code)
   - Structured procedures and procedural knowledge: Skills and MCP for task-specific instructions and tools, that are maintained (together with the code or in their own repo)
   - Use skills to harness your AI agents
+  - Use clear, well structured, concise, and informative prompts
 - Use planning, documenting the plan and maintaining the plan to keep the changes structured, preferably in small steps and on task
   - Don’t let the agent write long stretches of code, always little pieces to make sure to stay on the task (“vibe coding”, handing over complete control to agent)
   - Do not create slop: unnecessarily lengthy or complicated code 
@@ -267,7 +268,7 @@ Costs were not addressed during the session, as GWDG \cite{gwdg} provided partic
   - Ask for test suggestions including edge cases, negative testing, mocking
   - Request suggestions for code improvements
   - Use meaningful names to help your agent understand your code better
-  - Use version control and commit messages to help your agent understand the code history
+  - Use version control and descriptive commit messages as checkpoints to track development progress and provide coding agents with context about the code history.
   - Use code documentation to help your agent understand the code and its purpose
   - Use code comments to help your agent understand the code and its purpose
   - Let the agent document all steps of the development process, including the reasoning behind decisions, to ensure reproducibility and transparency; this is also good for your own understanding and for future developers and for the agent itself, as it can use this information to continue the development process at a later time
