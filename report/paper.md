@@ -187,7 +187,7 @@ simulating population dynamics:
 2. **BDD for a simulation application**: Learn how to structure intent and translate requirements into testable, executable specifications.
 3. **Building a verifier for a skill-based agentic bug-fixing workflow**: Apply established testing methods and LLMs to verify an agentic harness element.
 
-Participants were required to prepare their AI agent harness (e.g. Claude, Codex, or Pi) in advance. All exercises and their solutions are available on GitHub \cite{qainai}.
+Participants were required to prepare their AI agent harness (e.g.\ Claude, Codex, or Pi) in advance. All exercises and their solutions are available on GitHub \cite{qainai}.
 
 The session concluded with an open discussion in which participants shared their experiences and challenges in verifying AI-assisted software development. Key themes included the shift in focus from code to requirements and specifications, its potential impact on the joy of coding, and the need for best practices in behaviour-driven development (BDD), which is not yet widely adopted. The discussion also sparked further conversations throughout the workshop, with presenters receiving questions about verification libraries and techniques, as well as the long-term relevance and sustainability of the presented approaches.
 
