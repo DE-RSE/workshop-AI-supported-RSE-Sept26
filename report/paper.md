@@ -318,6 +318,8 @@ Therefore, we held this workshop in September and are now providing the summary 
 
 Another output are documents and teaching materials, that can be incorporated in future courses; and insights into how to teach this subject: A combination of theory and hands-on provides the necessary skills to use agentic AI.
 
+A further strength of the workshop was that it brought together experts from different disciplines. Elle O'Brien, a lecturer, contributed her research on how scientists use AI in their programming practice. Ethicist Hermann Diebel-Fischer asked what the technology can do, and also what it means for us as human beings and what responsibilities follow from it. Consultant Tobias Schlauch raised awareness of the legal and licensing questions surrounding AI-generated code. Each brought a distinct perspective on generative AI, and together they shaped both the outcomes of the workshop and the content of this report.
+
 The workshop also highlighted the importance of providing opportunities for continued community dialogue and knowledge exchange. Such platforms are particularly valuable given the ongoing discussions around establishing standardized approaches to the effective, responsible, and efficient use of AI.
 
 The workshop also showed that there is still some divergence in how RSEs and researchers use these tools, however it is converging more and more towards Claude Code and general agentic use.
