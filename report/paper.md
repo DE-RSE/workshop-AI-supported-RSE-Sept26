@@ -324,9 +324,6 @@ The workshop also highlighted the importance of providing opportunities for cont
 
 The workshop also showed that there is still some divergence in how RSEs and researchers use these tools, however it is converging more and more towards Claude Code and general agentic use.
 
-One issue that needs clarification is the copyright of AI-generated code.
-In the future, we would like to repeat the event with updated content, and extend the time allotted to the workshop to allow more direct hands-on interactions.
-
 # Outlook and Future Initiatives
 
 ## Format of Future Events
@@ -356,6 +353,10 @@ Similar initiatives are emerging in other RSE communities, for example in the So
 ## Activities of the AI4RSE Working Group
 
 *[Briefly describe ongoing or planned activities, e.g. regular meetups, talks at deRSE conferences, shared guidelines, collections of best practices, and how others can join.]*
+
+## Copy rights
+
+One issue that needs clarification is the copyright of AI-generated code.
 
 # Metadata
 
