@@ -187,7 +187,7 @@ simulating population dynamics:
 2. **BDD for a simulation application**: Learn how to structure intent and translate requirements into testable, executable specifications.
 3. **Building a verifier for a skill-based agentic bug-fixing workflow**: Apply established testing methods and LLMs to verify an agentic harness element.
 
-Participants were required to prepare their AI agent harness (e.g. Claude, Codex, or Pi) in advance. All exercises and their solutions are available on GitHub \cite{qainai}.
+Participants were required to prepare their AI agent harness (e.g.\ Claude, Codex, or Pi) in advance. All exercises and their solutions are available on GitHub \cite{qainai}.
 
 The session concluded with an open discussion in which participants shared their experiences and challenges in verifying AI-assisted software development. Key themes included the shift in focus from code to requirements and specifications, its potential impact on the joy of coding, and the need for best practices in behaviour-driven development (BDD), which is not yet widely adopted. The discussion also sparked further conversations throughout the workshop, with presenters receiving questions about verification libraries and techniques, as well as the long-term relevance and sustainability of the presented approaches.
 
@@ -220,6 +220,25 @@ Approximately 20 participants attended this session on documenting AI contributi
 
 > [!WARNING]
 > **TODO:** This section needs to be written.
+
+#### B3: Hands-on agentic coding for research software development: experiences and challenges
+
+In this 45-minute session, participants received practical guidance on using agentic coding effectively as a research software engineer. Drawing on real-world examples from TIB (Leibniz Information Centre for Science and Technology), the session introduced various AI-related scholarly services developed at TIB. The main topics included:
+
+* The evolving role of software developers in the age of AI
+* The development of AI in software engineering from late 2022 to late 2025
+* Practical setups for agentic coding
+* An AI-assisted feature development workflow, from ideation to implementation
+* Real-world applications of agentic coding at TIB
+
+Regarding the agentic coding setup, the contributor discussed several key components, including coding agents (e.g.\ Claude, Codex, and OpenCode), CLI-based tools and IDE extensions, model selection, and effort settings. The use of parallel agents was recommended to improve productivity while individual agents process tasks. Suggested approaches included running multiple Claude sessions, using Git worktrees, and experimenting with different models.
+
+The contributor also emphasized the importance of extensive Git usage for managing code changes and recommended retaining direct control over Git operations rather than delegating them to Claude.
+
+The session also included a demonstration of an AI-assisted feature development workflow. The process covered the following stages: issue definition, brainstorming, mockup creation, planning, implementation, UI/UX evaluation, code review, and final commit and review.
+
+> [!NOTE]
+> **TODO:** Add one or two sentences about how participants did in the session. I did not attend this session, so I cannot comment on this.
 
 #### B4: From Code Generation to Control: Engineering Reliable Software with AI
 
