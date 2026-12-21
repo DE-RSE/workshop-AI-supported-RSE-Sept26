@@ -186,15 +186,15 @@ All workshop materials are available on GWDG \cite{a1saia}.
 
 #### A2: Gemini as a Coding Assistant and Debugging Collaborator Using AMERH Framework (Eman A. M. Amer, Virginia Tech)
 
-In this 90-minute session, the presenter introduced AMERH (Ask, Museful, Evaluate, React, and Chain/ Refine), a structured framework for developing effective prompts and optimizing interactions with generative AI models \cite{eman202510.0006}. The framework is grounded in Vygotsky’s Zone of Proximal Development (ZPD).
+In this 90-minute session, the presenter introduced AMERH (Ask, Museful, Evaluate, React, and Chain/Refine), a structured framework for developing effective prompts and optimizing interactions with generative AI models \cite{eman202510.0006}. The framework is grounded in Vygotsky’s Zone of Proximal Development (ZPD).
 
 Each principle was explained using examples of weak and effective prompts:
 
-* **Ask**: Formulate a clear initial question or instruction to establish the primary task.
-* **Museful**: Incorporate seven essential elements into the prompt: persona/profession (the role of the AI system), situation (context), intent (goal), concepts (subjects), audience (target group), restrictions (contraints), and task (deliverables). Additional advanced elements were also discussed.
-* **Evaluate**: Critically assess prompts for potential bias and evaluate AI-generated responses for factual accuracy, completeness, and overlooked counterarguments. Avoid framing and one-sided questions.
-* **React**: Identify gaps, errors, and ambiguities in AI responses and provide specific, constructive feedback to guide the model toward the intended outcome (e.g. like/dislike the answer).
-* **Chain/Refine**: *Chain* involves using the output of one step as the input for the next, creating a coherent sequence of interactions. *Refine* focuses on improving the clarity, structure, and style of an existing draft without changing its fundamental objective. This can target the length of the answer, citations, file formats, the medium (e.g. podcast), the tone, output style, geographic location or accessibility; it is not necessary to use all elements.
+- **Ask**: Formulate a clear initial question or instruction to establish the primary task.
+- **Museful**: Incorporate seven essential elements into the prompt: persona/profession (the role of the AI system), situation (context), intent (goal), concepts (subjects), audience (target group), restrictions (constraints), and task (deliverables). Additional advanced elements were also discussed.
+- **Evaluate**: Critically assess prompts for potential bias and evaluate AI-generated responses for factual accuracy, completeness, and overlooked counterarguments. Avoid framing and one-sided questions.
+- **React**: Identify gaps, errors, and ambiguities in AI responses and provide specific, constructive feedback to guide the model toward the intended outcome (e.g. like/dislike the answer).
+- **Chain/Refine**: *Chain* involves using the output of one step as the input for the next, creating a coherent sequence of interactions. *Refine* focuses on improving the clarity, structure, and style of an existing draft without changing its fundamental objective. This can target the length of the answer, citations, file formats, the medium (e.g. podcast), the tone, output style, geographic location or accessibility; it is not necessary to use all elements.
 
 During the session, participants asked if it is possible to use the framework as a skill; according to the presenter, this is possible but has not been tested yet.
 
@@ -214,11 +214,11 @@ The software quality segment highlighted how AI coding agents shift verification
 Participants chose one of three exercises with a tiny Python project that solves a nonlinear ordinary differential equation (ODE),
 simulating population dynamics:
 
-1. **TDD for simulation code**: Explore how to improve an agent's fidelity through verifiable, incremental goals.
-2. **BDD for a simulation application**: Learn how to structure intent and translate requirements into testable, executable specifications.
-3. **Building a verifier for a skill-based agentic bug-fixing workflow**: Apply established testing methods and LLMs to verify an agentic harness element.
+- **TDD for simulation code**: Explore how to improve an agent's fidelity through verifiable, incremental goals.
+- **BDD for a simulation application**: Learn how to structure intent and translate requirements into testable, executable specifications.
+- **Building a verifier for a skill-based agentic bug-fixing workflow**: Apply established testing methods and LLMs to verify an agentic harness element.
 
-Participants were required to prepare their AI agent harness (e.g.\ Claude, Codex, or Pi) in advance. All exercises and their solutions are available on GitHub \cite{qainai}.
+Participants were required to prepare their AI agent harness (e.g. Claude, Codex, or Pi) in advance. All exercises and their solutions are available on GitHub \cite{qainai}.
 
 The session concluded with an open discussion in which participants shared their experiences and challenges in verifying AI-assisted software development. Key themes included the shift in focus from code to requirements and specifications, its potential impact on the joy of coding, and the need for best practices in behavior-driven development (BDD), which is not yet widely adopted. The discussion also sparked further conversations throughout the workshop, with presenters receiving questions about verification libraries and techniques, as well as the long-term relevance and sustainability of the presented approaches.
 
@@ -235,7 +235,7 @@ The session also outlined how skills and MCP servers complement each other and h
 
 Most participants were able to follow the instructions and complete the tasks, although some encountered difficulties connecting their coding tool to an MCP server. While MCP itself is standardized, the way agentic coding tools connect to MCP servers is not; although the presenters provided setup instructions for the most common tools, this remained a source of confusion. Questions during the session centered mainly on when to use an MCP server, a skill, or both, and on the role of context management. The tasks were deliberately extensive: the aim was to get participants started during the session so that they could complete the exercises at their own pace afterwards. All materials are available on GitHub \cite{mcp-skill-repo1,mcp-skill-repo2,mcp-skill-repo3} and Indico \cite{hifis2026workshop}.
 
-### Day 2: Sessions A3, A4, B3, B4
+### Day 2: Sessions A3, A4, B3 (parts 1 and 2), B4
 
 #### A3: AI Declaration Format and AI agent skills for Research Software Engineering (Faruk Diblen, Netherlands eScience Center)
 
@@ -257,13 +257,13 @@ In this 90-minute session, the presenter first introduced vibe coding as an appr
 
 In this 45-minute session, participants received practical guidance on using agentic coding effectively as a research software engineer. Drawing on real-world examples from TIB (Leibniz Information Centre for Science and Technology), the session introduced various AI-related scholarly services developed at TIB. The main topics included:
 
-* The evolving role of software developers in the age of AI
-* The development of AI in software engineering from late 2022 to late 2025
-* Practical setups for agentic coding
-* An AI-assisted feature development workflow, from ideation to implementation
-* Real-world applications of agentic coding at TIB
+- The evolving role of software developers in the age of AI
+- The development of AI in software engineering from late 2022 to late 2025
+- Practical setups for agentic coding
+- An AI-assisted feature development workflow, from ideation to implementation
+- Real-world applications of agentic coding at TIB
 
-Regarding the agentic coding setup, the presenter discussed several key components, including coding agents (e.g.\ Claude, Codex, and OpenCode), CLI-based tools and IDE extensions, model selection, and effort settings. The use of parallel agents was recommended to improve productivity while individual agents process tasks. Suggested approaches included running multiple Claude sessions, using Git worktrees, and experimenting with different models.
+Regarding the agentic coding setup, the presenter discussed several key components, including coding agents (e.g. Claude, Codex, and OpenCode), CLI-based tools and IDE extensions, model selection, and effort settings. The use of parallel agents was recommended to improve productivity while individual agents process tasks. Suggested approaches included running multiple Claude sessions, using Git worktrees, and experimenting with different models.
 
 The presenter also emphasized the importance of extensive Git usage for managing code changes and recommended retaining direct control over Git operations rather than delegating them to Claude.
 
