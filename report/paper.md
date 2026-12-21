@@ -186,7 +186,7 @@ All workshop materials are available on GWDG \cite{a1saia}.
 
 #### A2: Gemini as a Coding Assistant and Debugging Collaborator Using AMERH Framework (Eman A. M. Amer, Virginia Tech)
 
-In this 90-minute session, the contributor introduced AMERH (Ask, Museful, Evaluate, React, and Chain/ Refine), a structured framework for developing effective prompts and optimizing interactions with generative AI models \cite{eman202510.0006}. The framework is grounded in Vygotsky’s Zone of Proximal Development (ZPD).
+In this 90-minute session, the presenter introduced AMERH (Ask, Museful, Evaluate, React, and Chain/ Refine), a structured framework for developing effective prompts and optimizing interactions with generative AI models \cite{eman202510.0006}. The framework is grounded in Vygotsky’s Zone of Proximal Development (ZPD).
 
 Each principle was explained using examples of weak and effective prompts:
 
@@ -209,7 +209,7 @@ Three key questions in the AI era are explored: (1) Are we building the product 
 
 The session opened with a three-part introduction to provide context for the hands-on exercises: (i) agentic AI, including its applications, context and harness engineering, and agent architecture; (ii) similarities and differences between LLMs and human users; and (iii) fundamental concepts of software quality assurance.
 
-The software quality segment highlighted how AI coding agents shift verification targets and primary toolsets compared with traditional software development. The discussion drew on both academic literature and contributors' practical experiences. Three verification techniques were selected for the hands-on exercises: (i) test-driven development (TDD), (ii) behaviour-driven development (BDD), and (iii) LLM-as-a-judge.
+The software quality segment highlighted how AI coding agents shift verification targets and primary toolsets compared with traditional software development. The discussion drew on both academic literature and the presenters' practical experiences. Three verification techniques were selected for the hands-on exercises: (i) test-driven development (TDD), (ii) behaviour-driven development (BDD), and (iii) LLM-as-a-judge.
 
 Participants chose one of three exercises with a tiny Python project that solves a nonlinear ordinary differential equation (ODE),
 simulating population dynamics:
@@ -243,7 +243,7 @@ Approximately 20 participants attended this 90-minute session on documenting AI 
 
 #### A4: Vibe Coding: A Useful Science Tool (Till Korten, Helmholtz AI, Helmholtz-Zentrum Dresden-Rossendorf)
 
-In this 90-minute session, the speaker first introduced vibe coding as an approach to software development in which coding agents operate largely autonomously, illustrating this with examples such as web-based coding workflows using GitHub Copilot. He then presented several best practices, including specifying what should be achieved rather than how it should be implemented, carefully planning prompts, structuring tasks using checklists, and reviewing AI-generated code. The speaker subsequently addressed software maintainability, emphasizing the importance of documentation, modular code, avoiding code duplication, using formatters and linters, and implementing automated tests. Example prompts were provided to demonstrate how these principles can be incorporated into agentic coding workflows. The session also covered the safe execution of code and tests by agents and introduced agent skills and the Model Context Protocol (MCP). A distinction was drawn between coding agents and conventional coding assistants, with the latter primarily providing inline code suggestions within an IDE. During the practical part of the session, participants applied the presented principles to their own software development challenges or explored tasks relevant to their daily work.
+In this 90-minute session, the presenter first introduced vibe coding as an approach to software development in which coding agents operate largely autonomously, illustrating this with examples such as web-based coding workflows using GitHub Copilot. The presenter then outlined several best practices, including specifying what should be achieved rather than how it should be implemented, carefully planning prompts, structuring tasks using checklists, and reviewing AI-generated code. Next, the presenter addressed software maintainability, emphasizing the importance of documentation, modular code, avoiding code duplication, using formatters and linters, and implementing automated tests. Example prompts were provided to demonstrate how these principles can be incorporated into agentic coding workflows. The session also covered the safe execution of code and tests by agents and introduced agent skills and the Model Context Protocol (MCP). A distinction was drawn between coding agents and conventional coding assistants, with the latter primarily providing inline code suggestions within an IDE. During the practical part of the session, participants applied the presented principles to their own software development challenges or explored tasks relevant to their daily work.
 
 > [!NOTE]
 > **TODO:** Add one or two sentences about how participants did in the session. I did not attend this session, so I cannot comment on this.
@@ -263,9 +263,9 @@ In this 45-minute session, participants received practical guidance on using age
 * An AI-assisted feature development workflow, from ideation to implementation
 * Real-world applications of agentic coding at TIB
 
-Regarding the agentic coding setup, the contributor discussed several key components, including coding agents (e.g.\ Claude, Codex, and OpenCode), CLI-based tools and IDE extensions, model selection, and effort settings. The use of parallel agents was recommended to improve productivity while individual agents process tasks. Suggested approaches included running multiple Claude sessions, using Git worktrees, and experimenting with different models.
+Regarding the agentic coding setup, the presenter discussed several key components, including coding agents (e.g.\ Claude, Codex, and OpenCode), CLI-based tools and IDE extensions, model selection, and effort settings. The use of parallel agents was recommended to improve productivity while individual agents process tasks. Suggested approaches included running multiple Claude sessions, using Git worktrees, and experimenting with different models.
 
-The contributor also emphasized the importance of extensive Git usage for managing code changes and recommended retaining direct control over Git operations rather than delegating them to Claude.
+The presenter also emphasized the importance of extensive Git usage for managing code changes and recommended retaining direct control over Git operations rather than delegating them to Claude.
 
 The session also included a demonstration of an AI-assisted feature development workflow. The process covered the following stages: issue definition, brainstorming, mockup creation, planning, implementation, UI/UX evaluation, code review, and final commit and review.
 
@@ -276,11 +276,11 @@ The session also included a demonstration of an AI-assisted feature development 
 
 The 90-minute session was attended by approximately 15–20 participants, who engaged actively and raised numerous questions.
 
-Based on the participants' backgrounds and experience levels reported in the pre-workshop survey, we designed two exercises, one for beginners and one for advanced participants; both are publicly available on GitHub \cite{TODO-exercises}.
+Based on the participants' backgrounds and experience levels reported in the pre-workshop survey, the presenters designed two exercises, one for beginners and one for advanced participants; both are publicly available on GitHub \cite{TODO-exercises}.
 
 The session was structured in three parts: a 10-minute introductory presentation, a 75-minute hands-on exercise in which participants applied the concepts presented, and a 5-minute wrap-up. The presentation was well received but took longer than planned (approximately 15–20 minutes), which reduced the time available for the exercise. The exercise was designed to fit within 75 minutes, assuming that participants would set up their development environment and software project before the workshop. Participants were reminded of this requirement by email two weeks in advance, verbally during the workshop kick-off on day 1, on the session pad \cite{gwdg2026b4pad}, and in the exercise instructions, which were also shared in advance.
 
-Nevertheless, most participants had not completed the setup beforehand, which cost them at least 10 minutes. Consequently, most participants did not complete the exercise within the allotted time, as also reflected in the post-workshop survey (see Section TODO). Anticipating this, we provided solutions and explanations for both exercises so that participants could continue working independently after the session. For future workshops, we will provide more detailed setup instructions and allocate time for a guided setup at the beginning of the session.
+Nevertheless, most participants had not completed the setup beforehand, which cost them at least 10 minutes. Consequently, most participants did not complete the exercise within the allotted time, as also reflected in the post-workshop survey (see Section TODO). Anticipating this, the presenters provided solutions and explanations for both exercises so that participants could continue working independently after the session. For future workshops, the presenters plan to provide more detailed setup instructions and to allocate time for a guided setup at the beginning of the session.
 
 Although the exercises were designed to be tool-agnostic, some steps, such as project planning, took longer than expected. Response times depend strongly on the chosen model and its reasoning effort. Future exercises should therefore include recommendations on suitable models and effort levels, and their timing should account for these differences.
 
