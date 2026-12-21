@@ -186,7 +186,7 @@ All workshop materials are available on GWDG \cite{a1saia}.
 
 #### A2: Gemini as a Coding Assistant and Debugging Collaborator Using AMERH Framework (Eman A. M. Amer, Virginia Tech)
 
-In this session, the contributor introduced AMERH (Ask, Museful, Evaluate, React, and Chain/ Refine), a structured framework for developing effective prompts and optimizing interactions with generative AI models \cite{eman202510.0006}. The framework is grounded in Vygotsky’s Zone of Proximal Development (ZPD).
+In this 90-minute session, the contributor introduced AMERH (Ask, Museful, Evaluate, React, and Chain/ Refine), a structured framework for developing effective prompts and optimizing interactions with generative AI models \cite{eman202510.0006}. The framework is grounded in Vygotsky’s Zone of Proximal Development (ZPD).
 
 Each principle was explained using examples of weak and effective prompts:
 
@@ -203,7 +203,7 @@ During the session, participants asked if it is possible to use the framework as
 
 #### B1: Quality Assurance in the Age of AI (Harald Mack, Tuyen Le, Scientific Software Center, Heidelberg University)
 
-The session was attended by approximately 22 participants and lasted 90 minutes, focusing on the verification of AI-assisted software development.
+The 90-minute session was attended by approximately 22 participants and lasted 90 minutes, focusing on the verification of AI-assisted software development.
 
 Three key questions in the AI era are explored: (1) Are we building the product right? (2) What changes when we move from coding ourselves to using coding agents? and (3) What is different between verifying classical software and verifying agentic software? Discussions centred on testing and auditability.
 
@@ -239,7 +239,7 @@ Most participants were able to follow the instructions and complete the tasks, a
 
 #### A3: AI Declaration Format and AI agent skills for Research Software Engineering (Faruk Diblen, eScience center)
 
-Approximately 20 participants attended this session on documenting AI contributions in the software development process. After an introduction to the AI Declaration Format \cite{aidecl}, participants created the required YAML files in their own repositories using both the command-line interface (CLI) and the web tool. The Research Software Engineering agent skills \cite{diblen2026rseng} were then introduced, and participants installed and tested them. The session concluded with a discussion of the vocabulary and options of the AI Declaration Format.
+Approximately 20 participants attended this 90-minute session on documenting AI contributions in the software development process. After an introduction to the AI Declaration Format \cite{aidecl}, participants created the required YAML files in their own repositories using both the command-line interface (CLI) and the web tool. The Research Software Engineering agent skills \cite{diblen2026rseng} were then introduced, and participants installed and tested them. The session concluded with a discussion of the vocabulary and options of the AI Declaration Format.
 
 #### A4: Vibe Coding: A Useful Science Tool (Till Korten, Helmholtz AI, Helmholtz-Zentrum Dresden-Rossendorf)
 
