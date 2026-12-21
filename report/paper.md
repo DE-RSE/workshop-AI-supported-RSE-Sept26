@@ -172,13 +172,12 @@ In this session, the contributor introduced AMERH (Ask, Museful, Evaluate, React
 Each principle was explained using examples of weak and effective prompts:
 
 * **Ask**: Formulate a clear initial question or instruction to establish the primary task.
-* **Museful**: Incorporate seven essential elements into the prompt: persona/profession, situation, intent, concept, audience, restrictions, and task. Additional advanced elements were also discussed.
-* **Evaluate**: Critically assess prompts for potential bias and evaluate AI-generated responses for factual accuracy, completeness, and overlooked counterarguments.
-* **React**: Identify gaps, errors, and ambiguities in AI responses and provide specific, constructive feedback to guide the model towards the intended outcome.
-* **Chain/Refine**: *Chain* involves using the output of one step as the input for the next, creating a coherent sequence of interactions. *Refine* focuses on improving the clarity, structure, and style of an existing draft without changing its fundamental objective.
+* **Museful**: Incorporate seven essential elements into the prompt: persona/profession (the role of the AI system), situation (context), intent (goal), concepts (subjects), audience (target group), restrictions (contraints), and task (deliverables). Additional advanced elements were also discussed.
+* **Evaluate**: Critically assess prompts for potential bias and evaluate AI-generated responses for factual accuracy, completeness, and overlooked counterarguments. Avoid framing and one-sided questions.
+* **React**: Identify gaps, errors, and ambiguities in AI responses and provide specific, constructive feedback to guide the model towards the intended outcome (e.g. like/dislike the answer).
+* **Chain/Refine**: *Chain* involves using the output of one step as the input for the next, creating a coherent sequence of interactions. *Refine* focuses on improving the clarity, structure, and style of an existing draft without changing its fundamental objective. This can target the length of the answer, citations, file formats, the medium (e.g. podcast), the tone, output style, geographic location or accessibility; it is not necessary to use all elements.
 
-> [!NOTE]
-> **TODO:** Sebastian please write one or two sentences about how participants did in the session. I did not attend this session, so I cannot comment on this.
+During the session, participants asked if it is possible to use the framework as a skill; according to the presenter, this is possible but has not been tested yet.
 
 #### B1: Quality Assurance in the Age of AI
 
