@@ -153,55 +153,15 @@ The subsequent discussion addressed the impact of AI on both the creation and ex
 
 ## Hands-on sessions
 
-**Here we need a general summary instead.**
+The hands-on sessions covered a broad spectrum of AI-assisted research software development; from introductory approaches to agentic coding, to advanced methods for integrating, customizing, and controlling AI agents. Participants explored the use of AI throughout the software development lifecycle, including project planning, prototyping, implementation, debugging, documentation, and performance optimization. Beyond code generation, the sessions demonstrated how AI agents can be extended with specialized tools, domain-specific knowledge, and reusable skills, as well as how natural language interfaces can lower the barriers to accessing complex research infrastructures and data.
 
+A recurring theme across the sessions was the importance of maintaining human oversight and engineering rigor. Particular emphasis was placed on software verification and validation, requirement-driven development, traceability, and the transparent documentation of AI contributions. The development of programming competencies and critical thinking was  emphasized, rather than the mere delegation of tasks to AI. Overall, the sessions illustrated how AI-assisted development can enhance productivity and accessibility together with systematic approaches to ensuring software quality, reliability, reproducibility, and sustainability.
 
-1. **[A1] Building Software by Talking to AI - and Making It Run Faster** (Jaison Lewis, Anja Gerbes, GWDG): This joint workshop brings together two complementary perspectives on AI-assisted software development: building software from scratch using natural language, and optimising existing code using LLM-powered performance analysis. The first session introduces complete beginners to agentic coding using Opencode and SAIA. Participants will learn to direct an AI agent using plain language, plan a project with a reasoning model, and leave with a fully structured project ready to build — no coding experience required. The second session introduces PASCIT (Performance Analysis and Source Code Instrumentation Toolsuite), a framework that uses LLMs to profile, instrument, and automatically optimise research software. Participants will analyse real computational kernels, generate and compare optimised code, and run closed-loop auto-optimisation with hardware performance counters — gaining measurable, empirically validated speedups within the session. Together, the two sessions cover the full arc of modern AI-assisted software work: from describing an idea in plain language and scaffolding a project, to profiling and optimising the code that results. Participants leave with practical experience of both workflows and a clear picture of how AI tools can support researchers and developers at every stage of the software lifecycle.
-2. **[A2] Gemini as a Coding Assistant and Debugging Collaborator Using AMERH Framework** (Eman A. M. Amer): As Generative AI (GenAI) becomes increasingly integral to software development, instructional priorities should shift toward training students to use large language models (LLMs) as interactive tutors rather than solely as code generators. This workshop presents AMERH (Ask, Museful, Evaluate, React, and Chain/Refine), a structured framework grounded in Vygotsky’s Zone of Proximal Development (ZPD). The AMERH framework aims to enhance students' programming competencies and address issues arising from copy-paste practices that hinder critical thinking. The workshop positions learners as active participants in their educational process. I will introduce the AMERH Framework as a structured methodology for writing effective prompts, followed by a hands-on coding example that demonstrates how to leverage AMERH to learn programming, such as Python, and utilize AI as an assistant, debugger, and collaborator.
-3. **[B1] Quality Assurance in the Age of AI** (Harald Mack, Tuyen Le, SSC): One promise implicit in the current AI hype cycle is that AI transforms tasks from requiring intent, expertise and skill into requiring only intent and a tool. However, experience in engineering tells us that under constraint intent is not enough, and that for all tools, a solid engineering approach is needed to ensure quality and reliability. With agentic AI rapidly becoming ubiquitous, the need for solid principles and workflows to verify and validate these systems. In science, this becomes especially important because it often deals with unique problems and previously unknown patterns and questions. This increases the stakes of AI failure, and thus the need for validation and verification (“are we building the right product” and “are we building the product right”). In this contribution, we will focus on verification, and identify a number of failure modes of AI in scientific contexts. We propose a set of approaches to quality assurance and verification to mitigate them, covering testing, architecture, documentation and auditability, and will work on them practically. Given the fast moving field, participants are invited to contribute their own experiences and approaches to quality assurance in the context of AI in science, aiming for an active exchange of ideas and best practices.   
-4. **[B2] Hands-on MCP, SKILL.md and RAG: Enhancing AI agents** (Inga Ulusoy, Sára Veselá): Large language models (LLMs) are the foundation for AI agents, which constitute software systems with planning, reasoning and decision-making capabilities. By providing access to specialized resources, agents can be enhanced through MCPs (model-context protocol\cite{anthropic2024mcp}), skills\cite{agentskills2025} or RAG (retrieval-augmented generation\cite{lewis2020retrieval}). MCPs provide a standardized protocol to supplement AI agents with tools. Key principle of an MCP is the decoupling of tool providers - the MCP server - from the agent capabilities. This allows multiple MCPs to work together or supply a larger software system that is composed of AI agents. On the other hand, AI agents can be supplemented with skills. Skills are declared through SKILL.md files that allow a progressive disclosure of the agent's context. As such, skills provide additional resources to the AI agent as needed. In this hands-on session, we will show how to use MCPs and skills, and which technique serves which purpose. We will also show how this expands on RAG technology with examples.
-5. **[A3] AI Declaration Format and AI agent skills for Research Software Engineering** (Faruk Diblen, eScience center): 
-Generative AI is transforming Research Software Engineering , but it also introduces critical challenges for scientific integrity, reproducibility, and software sustainability. As open science policies and regulations like the EU AI Act evolve, transparently tracking the provenance of AI-generated code is shifting from a best practice to a strict requirement. In this 90-minute hands-on workshop, we will tackle AI transparency in research workflows using the AI Declaration Format\cite{aideclaration2026} - -a lightweight, machine-readable standard designed to document AI involvement directly within your codebase. We will also use a pack of AI coding agent skills\cite{diblen2026rseng} to maintain the AI declaration file.
-What you will do:
-- Understand the Stakes: Learn why AI provenance is critical for reproducible science and mitigating the "maintenance debt" of black-box code generation.
-- Get Hands-On: Create, validate, and integrate your own AI declarations into a sample repository using the aidecl CLI tool and Web App.
-- Shape the Standard: We are actively developing this framework! Throughout the session, we will collect your feedback and ask for your ideas on how to improve the current format and tooling to better serve the RSE community.
-- install and use rseng-agent-skills, a pack of research software engineering skills your coding agent applies by itself, so the declaration is maintained automatically
-- Both projects are in active development, and we would like to get your feedback.
-6. **[A4] Vibe Coding: A Useful Science Tool** (Till Korten): A hands-on session on vibe coding and AI coding agents. It introduces coding agents that work largely autonomously to implement features, fix bugs, and write documentation. Topics include web-based coding workflows using GitHub issues and pull requests, best practices for prompting agents, writing maintainable code, and the strengths and limitations of coding agents for scientific software development.
-7. **[B3] Semantic Search using LLMs** (Alexander Schlemmer, IndiScale): Searching semantic data management systems and knowledge graphs is a challenging endeavour. Prevalent semantic query languages like SPARQL are difficult to learn and therefore pose a high barrier to widespread adoption among non-technical users. Large language models  (LLMs) provide a promising way to enable researchers without advanced skills in SPARQL or other domain-specific search languages to perform specific data queries that can be used for subsequent analysis and automation. We have developed an LLM-based query interface for the open-source semantic data management system LinkAhead. Its main component is a translator that converts natural language into LinkAhead's domain-specific query language, CQL. The component can be used with a variety of open-source, open-weight, or proprietary LLMs. Hallucination risks are mitigated through a combination of constrained query generation and human-in-the-loop verification. A graphical interface enables users to inspect generated queries in a structured form before execution, reducing the likelihood of incorrect queries being sent to the LinkAhead backend. This workshop will introduce the design and architecture of the LLM-based translator. Furthermore, we will present validation results and discuss limitations.
-7. **[B3] Hands-on agentic coding for research software development: experiences and challenges** (Allard Oelen, TIB):
-In this session, we explore practical experiences with agentic coding in the context of research software development at the TIB - Leibniz Information Centre for Science and Technology. Through real-world examples, we demonstrate how agentic approaches support the full development lifecycle, from rapid prototyping to production-ready feature implementation. Topics include agents, agent instructions, MCPs, skills, etc. We will share our experiences regarding workflows, challenges, and best practices for integrating agentic coding into research-driven software projects. Finally, we will explore how the recent developments in agentic coding have already reshaped our workflows and are likely to do so even more in the future.
-8. **[B4] From Code Generation to Control: Engineering Reliable Software with AI** (Edwin Carreno, Maxim Scheremetjew): AI-assisted development increases productivity by accelerating code generation; however, it introduces uncertainty in quality, control, and accountability, particularly as large volumes of generated artifacts exceed human capacity for effective review. Without principled integration, these risks can undermine software reliability. This hands-on session introduces a unified, constraint-driven and verification-oriented workflow for integrating AI across the Software Development Life Cycle, grounded in explicit separation of human-critical and AI-supported activities and in the principle that AI-generated artifacts must be validated against formalized requirements prior to integration. Participants will apply techniques for requirement-driven validation, traceability enforcement, and stage-wise verification, ensuring that human oversight governs critical decisions while AI supports generation. The session delivers a reproducible and systematic framework for leveraging AI while preserving reliability, accountability, and engineering rigor.
+In the following, we summarize the practical experiences for each hands-on session. 
 
-# Practical experiences
-
-## Keynote talks
-
-**I would include the practical experiences or discussion topics above in the introduction of the keynote sessions.**
-
-### The Ethical Dimensions of Employing AI-based Technologies (Hermann Diebel-Fischer, ScaDS.AI Dresden/Leipzig and TU Dresden)
-
-
-### How are scientists adopting AI coding tools? (Elle O’Brien, University of Michigan)
-
-
-### Integrated Science Environments: Usability in HPC as the Final Frontier (Lars Quentin, GWDG)
-
-
-### Software rights in times of AI (Tobias Schlauch, DLR)
-
-
-### Insecure by design? A human-centric security perspective on AI-assisted software development (Magdalena Glas)
-
-
-
-## Hands-on sessions
+## Practical experiences
 
 ### Day 1: Sessions A1, A2, B1, B2
-
-> [!WARNING]
-> **TODO:** This section needs to be written.
 
 #### A1: Building Software by Talking to AI - and Making It Run Faster
 
@@ -238,6 +198,9 @@ Each principle was explained using examples of weak and effective prompts:
 
 During the session, participants asked if it is possible to use the framework as a skill; according to the presenter, this is possible but has not been tested yet.
 
+> [!NOTE]
+> **TODO:** Add one or two sentences about how participants did in the session. I did not attend this session, so I cannot comment on this.
+
 #### B1: Quality Assurance in the Age of AI
 
 The session was attended by approximately 22 participants and lasted 90 minutes, focusing on the verification of AI-assisted software development.
@@ -258,7 +221,6 @@ simulating population dynamics:
 Participants were required to prepare their AI agent harness (e.g.\ Claude, Codex, or Pi) in advance. All exercises and their solutions are available on GitHub \cite{qainai}.
 
 The session concluded with an open discussion in which participants shared their experiences and challenges in verifying AI-assisted software development. Key themes included the shift in focus from code to requirements and specifications, its potential impact on the joy of coding, and the need for best practices in behaviour-driven development (BDD), which is not yet widely adopted. The discussion also sparked further conversations throughout the workshop, with presenters receiving questions about verification libraries and techniques, as well as the long-term relevance and sustainability of the presented approaches.
-
 
 #### B2: Hands-on MCP, SKILL.md and RAG: Enhancing AI agents
 
@@ -283,6 +245,9 @@ Approximately 20 participants attended this session on documenting AI contributi
 
 > [!WARNING]
 > **TODO:** This section needs to be written.
+
+> [!NOTE]
+> **TODO:** Add one or two sentences about how participants did in the session. I did not attend this session, so I cannot comment on this.
 
 #### B3: Semantic Search using LLMs
 
@@ -309,12 +274,6 @@ The session also included a demonstration of an AI-assisted feature development 
 > **TODO:** Add one or two sentences about how participants did in the session. I did not attend this session, so I cannot comment on this.
 
 #### B4: From Code Generation to Control: Engineering Reliable Software with AI
-
-> [!WARNING]
-> **TODO:** To be reviewed and completed by co-authors.
-
-> [!WARNING]
-> **TODO:** Citation keys are placeholders, add new citation entries to paper.bib and reference them in the text.
 
 The 90-minute session was attended by approximately 15–20 participants, who engaged actively and raised numerous questions.
 
