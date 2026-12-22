@@ -316,27 +316,33 @@ The workshop attracted 93 participants, predominantly research software engineer
 
 # Emerging best practices
 
-In the following, we discuss emerging best practices, sorted by topic area. Each practice is stated as a short instruction in bold, followed, where needed, by the reason for it or by details on how to implement it. The practices are then linked together in a table below together with the level at which each applies and the basis for it.
+In the following, we discuss emerging best practices, sorted by topic area. Each practice has a citable number and is stated as a short instruction in bold, followed, where needed, by the reason for it or by details on how to implement it:
 
-Note that we only provide general recommendations as to how to implement the practices, as this is still an emerging field (for example: how to correctly verify the technical correctness, when the AI agent writes both the code and the tests). These recommendations are given in the following section.
+**BPx: <what to do>.** <why, or how to do it>
 
-## Software quality
+The table at the end of this section summarizes all practices, together with the level at which each applies and the basis for it.
+
+Note that we only provide general recommendations on how to implement the practices, as this is still an emerging field. For example, it remains an open question how to verify technical correctness when the AI agent writes both the code and the tests.
+
+## Software quality (SQ)
 
 - Software engineering fundamentals:
-  - **BP1: Start with requirements engineering**: Good specifications lead to better results
-  - **BP2: Validate the software**: Validation ensures that the software meets the actual research need and is scientifically valid - are we building the right product?
-  - **BP3: Verify the software**: Verification ensures technical correctness - are we building the product right?
-- Software security, maintainability and extensibility:
-  - **BP4: Review generated code as untrusted contributions**
-  - **BP5: Ask the agent to critically review the code** for correctness, tests, security, performance, reliability, maintainability, design, compatibility, ... - and use new contexts for each review
-  - **BP6: Ask for test suggestions** including edge cases, negative testing, mocking
-  - **BP7: Request suggestions for code and architecture improvements**
-  - **BP8: Use meaningful names** for variables, functions, and modules to help your agent understand your code better
-  - **BP9: Use version control and descriptive commit messages** as checkpoints to track development progress and provide coding agents with context about the code history
-  - **BP10: Use code documentation and comments** to help your agent understand the code and its purpose
-  - **BP11: Let the agent document all steps of the development process**, including the reasoning behind decisions, to ensure reproducibility, transparency, and provenance
-  - **BP12: Check software package dependencies**, as the agent may have installed fake packages (package hallucinations \cite{arxiv250119012}, \cite{usenix-package-hallucinations}) with vulnerabilities or malicious code, or may have used outdated packages with known vulnerabilities
-  - **BP13: Check code clones and software licenses**, as the agent may have reproduced licensed code, used packages with incompatible licenses or violated license terms
+  - **BP-SQ1: Start with requirements engineering**: Good specifications lead to better results
+  - **BP-SQ2: Validate the software**: Validation ensures that the software meets the actual research need and is scientifically valid - are we building the right product?
+  - **BP-SQ3: Verify the software**: Verification ensures technical correctness - are we building the product right?
+- Code review, testing and security:
+  - **BP-SQ4: Review generated code as untrusted contributions**
+  - **BP-SQ5: Ask the agent to critically review the code** for correctness, tests, security, performance, reliability, maintainability, design, compatibility, ... - and use new contexts for each review
+  - **BP-SQ6: Ask for test suggestions** including edge cases, negative testing, mocking
+  - **BP-SQ7: Request suggestions for code and architecture improvements**
+- Documentation and traceability:
+  - **BP-SQ8: Use meaningful names** for variables, functions, and modules to help your agent understand your code better
+  - **BP-SQ9: Use version control and descriptive commit messages** as checkpoints to track development progress and provide coding agents with context about the code history
+  - **BP-SQ10: Use code documentation and comments** to help your agent understand the code and its purpose
+  - **BP-SQ11: Let the agent document all steps of the development process**, including the reasoning behind decisions, to ensure reproducibility, transparency, and provenance
+- Dependencies and licensing:
+  - **BP-SQ12: Check software package dependencies**, as the agent may have installed fake packages (package hallucinations \cite{arxiv250119012}, \cite{usenix-package-hallucinations}) with vulnerabilities or malicious code, or may have used outdated packages with known vulnerabilities
+  - **BP-SQ13: Check code clones and software licenses**, as the agent may have reproduced licensed code, used packages with incompatible licenses or violated license terms
 
 ## Working with AI agents
 
@@ -390,7 +396,6 @@ The below table lists each practice with a citable number, and the level at whic
 | BP8 | Responsible and transparent use | Consider using GWDG Academic Cloud service for AI coding and sensitive data handling | Institution | C |
 | BP9 | Responsible and transparent use | Use mock data or synthetic data, if you need to work with sensitive data | Individual | C |
 | BP10 | Responsible and transparent use | Use the AI Declaration Format within your project | Project | C, L |
-
 
 [^1]: We group the practices by the level at which they apply: 1) the individual researcher, 2) the project or team, and 3) the institution.
 
