@@ -354,22 +354,23 @@ Note that we only provide general recommendations on how to implement the practi
   - **BP-AG3: Use clear, well structured, concise, and informative prompts** by stating the goal, the relevant context, the constraints and the expected output, as the agent otherwise fills the gaps with its own assumptions
 - Planning and working in small steps:
   - **BP-AG4: Use planning**, documenting the plan and maintaining the plan to keep the changes structured and on task
-  - **BP-AG5: Work in small steps** instead of letting the agent write long stretches of code (“vibe coding”, handing over complete control to the agent), but work in small steps
+  - **BP-AG5: Work in small steps** instead of letting the agent write long stretches of code (“vibe coding”, handing over complete control to the agent)
   - **BP-AG6: Keep generated code short and simple**, as unnecessarily lengthy or complicated code (“slop”) is harder to review, understand and maintain
 
-## Human expertise and critical judgment
+## Human expertise and critical judgment (HE)
 
 - Maintaining RSE skills and understanding of the codebase:
-  - Ask to have code explained and to give reasons why this implementation is better than others or what would be alternatives
-  - Be ready to explain your implementation and why you did it like that
-  - Keep your RSEngs well-trained around AI topics and coding
-  - You still need to understand code and requirements to write code - and be good at it if you want to write good code
-- Understand the limits of your agent:
-  - Lack of context, coherence or relevance, context poisoning
-  - Varying quality and accuracy depending on provider, model, agentic coding tool, provider settings and harness settings that you have no access to
-  - Hallucinations: Makes up non-existing content or duplicates existing content
-  - Limited creativity (only what is in training data, cutting-edge or non-standard procedures do not receive great suggestions)
-  - Interpretability and explainability can be sometimes lacking
+  - **BP-HE1: Ask the agent to explain the code**, including why this implementation was chosen and what the alternatives are - and check the explanation against the code
+  - **BP-HE2: Be ready to explain your implementation** and the decisions behind it, as you remain responsible for the code
+  - **BP-HE3: Maintain your own coding skills**, as you need them to specify, review and correct what the agent produces
+  - **BP-HE4: Train RSEngs regularly in AI topics and coding**, so that they know current techniques and their risks, as tools and practices change quickly
+- Limits of AI agents:
+  - **BP-HE5: Understand the limits of your agent**, such as:
+    - Missing or misleading context, which leads to incoherent or irrelevant results (context poisoning)
+    - Varying quality and accuracy, depending on provider, model, coding tool, and settings that you may not have access to
+    - Hallucinations: invented content such as functions, packages or keywords; or the false assumption that something is missing from the codebase, leading to duplication
+    - Limited creativity (only what is prevalent in training data, cutting-edge or non-standard procedures will not be adequately reflected)
+    - Limited interpretability and explainability
 
 ## Responsible and transparent use
 
