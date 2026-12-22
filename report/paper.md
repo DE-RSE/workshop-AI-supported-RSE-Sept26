@@ -330,21 +330,25 @@ Note that we only provide general recommendations on how to implement the practi
 
 - Software engineering fundamentals:
   - **BP-SQ1: Start with requirements engineering**, as good specifications lead to better results
-  - **BP-SQ2: Validate the software** to ensure that it meets the actual research need and is scientifically valid - are we building the right product?
-  - **BP-SQ3: Verify the software** to ensure technical correctness - are we building the product right?, especially if the same agent writes both the code and the tests
+  - **BP-SQ2: Consider security from the start** by including security requirements in specifications and prompts, and evaluating the generated code
+  against them \cite{GLAS2026104842}
+  - **BP-SQ3: Validate the software** to ensure that it meets the actual research need and is scientifically valid - are we building the right product?
+  - **BP-SQ4: Verify the software** to ensure technical correctness - are we building the product right?, especially if the same agent writes both the code and the tests
 - Code review, testing and security:
-  - **BP-SQ4: Review generated code as untrusted contributions**, as it can look plausible and still be incorrect or insecure
-  - **BP-SQ5: Ask the agent to critically review the code** for aspects of correctness, security, performance, reliability, maintainability, design, compatibility, ... - and use new contexts for each review
-  - **BP-SQ6: Ask for test suggestions** including edge cases, negative testing, mocking
-  - **BP-SQ7: Request suggestions for code and architecture improvements**, but decide yourself which ones to adopt, as the agent may propose unnecessary changes
+  - **BP-SQ5: Review generated code as untrusted contributions**, since it can look plausible and still be incorrect or insecure
+  - **BP-SQ6: Ask the agent to critically review the code** for aspects of correctness, security, performance, reliability, maintainability, design, compatibility, ... - and use new contexts for each review
+  - **BP-SQ7: Ask for test suggestions** including edge cases, negative testing, mocking
+  - **BP-SQ8: Automate checks** by turning requirements into tests and running them together with linters and formatters in pre-commit hooks or continuous
+  integration, so that every change by the agent is verified in the same way
+  - **BP-SQ9: Request suggestions for code and architecture improvements**, but decide yourself which ones to adopt, as the agent may propose unnecessary changes
 - Documentation and traceability:
-  - **BP-SQ8: Use meaningful names** for variables, functions, and modules to help your agent understand your code better
-  - **BP-SQ9: Use version control and descriptive commit messages** as checkpoints to track development progress and provide coding agents with context about the code history
-  - **BP-SQ10: Use code documentation and comments** to help your agent understand the code and its purpose
-  - **BP-SQ11: Let the agent document all steps of the development process**, including the reasoning behind decisions, to ensure reproducibility, transparency, and provenance
+  - **BP-SQ10: Use meaningful names** for variables, functions, and modules to help your agent understand your code better
+  - **BP-SQ11: Use version control and descriptive commit messages** as checkpoints to track development progress and provide coding agents with context about the code history
+  - **BP-SQ12: Use code documentation and comments** to help your agent understand the code and its purpose
+  - **BP-SQ13: Let the agent document all steps of the development process**, including the reasoning behind decisions, to ensure reproducibility, transparency, and provenance
 - Dependencies and licensing:
-  - **BP-SQ12: Check software package dependencies**, as the agent may have installed fake packages (package hallucinations \cite{arxiv250119012}, \cite{usenix-package-hallucinations}) with vulnerabilities or malicious code, or may have used outdated packages with known vulnerabilities
-  - **BP-SQ13: Check for code clones and software licenses**, as the agent may have reproduced licensed code, used packages with incompatible licenses or violated license terms
+  - **BP-SQ14: Check software package dependencies**, as the agent may have installed fake packages (package hallucinations \cite{arxiv250119012}, \cite{usenix-package-hallucinations}) with vulnerabilities or malicious code, or may have used outdated packages with known vulnerabilities
+  - **BP-SQ15: Check for code clones and software licenses**, as the agent may have reproduced licensed code, used packages with incompatible licenses or violated license terms
 
 ## Working with AI agents (AG)
 
@@ -352,10 +356,12 @@ Note that we only provide general recommendations on how to implement the practi
   - **BP-AG1: Provide structured agent instructions** using global and project-specific `AGENTS.md` files and project-specific agent documentation (the latter maintained together with the code)
   - **BP-AG2: Use skills and MCP to harness your AI agents** as structured procedures and procedural knowledge support provenance and reproducibility; these task-specific instructions and tools are maintained together with the code or in their own repo
   - **BP-AG3: Use clear, well structured, concise, and informative prompts** by stating the goal, the relevant context, the constraints and the expected output, as the agent otherwise fills the gaps with its own assumptions
-- Planning and working in small steps:
+- Planning and control:
   - **BP-AG4: Use planning**, documenting the plan and maintaining the plan to keep the changes structured and on task
-  - **BP-AG5: Work in small steps** instead of letting the agent write long stretches of code (“vibe coding”, handing over complete control to the agent)
+  - **BP-AG5: Work in small steps** instead of letting the agent write long stretches of code (handing over complete control to the agent)
   - **BP-AG6: Keep generated code short and simple**, as unnecessarily lengthy or complicated code (“slop”) is harder to review, understand and maintain
+  - **BP-AG7: Limit what the agent may do** by restricting its permissions, running it in an isolated environment, and keeping control of Git operations
+  and package installations yourself
 
 ## Human expertise and critical judgment (HE)
 
@@ -366,7 +372,7 @@ Note that we only provide general recommendations on how to implement the practi
   - **BP-HE4: Train RSEngs regularly in AI topics and coding**, so that they know current techniques and their risks, as tools and practices change quickly
 - Limits of AI agents:
   - **BP-HE5: Understand the limits of your agent**, such as:
-    - Missing or misleading context, which leads to incoherent or irrelevant results (context poisoning)
+    - Missing or misleading context, which leads to incoherent or irrelevant results (context poisoning in the latter case)
     - Varying quality and accuracy, depending on provider, model, coding tool, and settings that you may not have access to
     - Hallucinations: invented content such as functions, packages or keywords; or the false assumption that something is missing from the codebase, leading to duplication
     - Limited creativity (only what is prevalent in training data, cutting-edge or non-standard procedures will not be adequately reflected)
@@ -375,13 +381,14 @@ Note that we only provide general recommendations on how to implement the practi
 ## Responsible and transparent use (RT)
 
 - Research data and code protection:
-  - **BP-RT1: Do not use sensitive or proprietary data in prompts or in files the agent can access**, as it is sent to the provider and may be used for training
+  - **BP-RT1: Do not expose sensitive or proprietary data to external AI providers**, neither in prompts nor in files the agent can access, as it may be used for training
   - **BP-RT2: Use locally run models** if you need to work with sensitive or proprietary data
   - **BP-RT3: Consider using institutionally hosted services for AI coding** that do not use the data for training
   - **BP-RT4: Use mock data or synthetic data** for testing and debugging, if you need to work with sensitive or proprietary data
   - **BP-RT5: Do not disclose source code to external AI providers**, if the source code is proprietary or sharing it with third parties is not permitted
-- Transparency:
-  - **BP-RT6: Declare AI use in your project** to document AI contributions transparently from the start, e.g. by using the AI Declaration Format\cite{aideclaration2026}, as this information is hard to reconstruct later
+- Transparency and governance:
+  - **BP-RT6: Declare AI use and human decisions in your project** transparently from the start, e.g. by using the AI Declaration Format\cite{aideclaration2026}, as this information is hard to reconstruct later, and human creative contributions can matter for copyright protection
+  - **BP-RT7: Agree on rules for AI use** in your team and institution, covering permitted tools and data, safe default configurations, and the level of scrutiny required for AI-generated contributions
 
 
 ## Best practice recommendations table
