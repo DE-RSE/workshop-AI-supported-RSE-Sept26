@@ -316,26 +316,27 @@ The workshop attracted 93 participants, predominantly research software engineer
 
 # Emerging best practices
 
-In the following, we discuss emerging best practices, sorted by topic area. The practices are then linked together in a table below together with the level at which each applies and the basis for it.
+In the following, we discuss emerging best practices, sorted by topic area. Each practice is stated as a short instruction in bold, followed, where needed, by the reason for it or by details on how to implement it. The practices are then linked together in a table below together with the level at which each applies and the basis for it.
 
-## Software engineering foundations and code quality
+Note that we only provide general recommendations as to how to implement the practices, as this is still an emerging field (for example: how to correctly verify the technical correctness, when the AI agent writes both the code and the tests). These recommendations are given in the following section.
 
-- Back to the roots:
-  - Requirements engineering: Good specifications lead to better results
-  - Software validation: Validation, both in terms of the technical and scientific validity, are key
-  - Software verification: Verification ensures technical correctness - how to do if AI writes both code and tests?
+## Software quality
+
+- Software engineering fundamentals:
+  - **BP1: Start with requirements engineering**: Good specifications lead to better results
+  - **BP2: Validate the software**: Validation ensures that the software meets the actual research need and is scientifically valid - are we building the right product?
+  - **BP3: Verify the software**: Verification ensures technical correctness - are we building the product right?
 - Software security, maintainability and extensibility:
-  - Review generated code as untrusted contributions
-  - Ask to have code critically reviewed in aspects of correctness, tests, security, performance, reliability, maintainability, design, compatibility … and use new contexts for each review
-  - Ask for test suggestions including edge cases, negative testing, mocking
-  - Request suggestions for code improvements
-  - Use meaningful names to help your agent understand your code better
-  - Use version control and descriptive commit messages as checkpoints to track development progress and provide coding agents with context about the code history.
-  - Use code documentation to help your agent understand the code and its purpose
-  - Use code comments to help your agent understand the code and its purpose
-  - Let the agent document all steps of the development process, including the reasoning behind decisions, to ensure reproducibility and transparency; this is also good for your own understanding and for future developers and for the agent itself, as it can use this information to continue the development process at a later time
-  - Check software package dependencies, as the agent may have installed fake packages (package hallucinations \cite{arxiv250119012}, \cite{usenix-package-hallucinations}) with vulnerabilities or malicious code, or may have used outdated packages with known vulnerabilities
-  - Check software licenses, as the agent may have used packages with incompatible licenses or may have violated license terms
+  - **BP4: Review generated code as untrusted contributions**
+  - **BP5: Ask the agent to critically review the code** for correctness, tests, security, performance, reliability, maintainability, design, compatibility, ... - and use new contexts for each review
+  - **BP6: Ask for test suggestions** including edge cases, negative testing, mocking
+  - **BP7: Request suggestions for code and architecture improvements**
+  - **BP8: Use meaningful names** for variables, functions, and modules to help your agent understand your code better
+  - **BP9: Use version control and descriptive commit messages** as checkpoints to track development progress and provide coding agents with context about the code history
+  - **BP10: Use code documentation and comments** to help your agent understand the code and its purpose
+  - **BP11: Let the agent document all steps of the development process**, including the reasoning behind decisions, to ensure reproducibility, transparency, and provenance
+  - **BP12: Check software package dependencies**, as the agent may have installed fake packages (package hallucinations \cite{arxiv250119012}, \cite{usenix-package-hallucinations}) with vulnerabilities or malicious code, or may have used outdated packages with known vulnerabilities
+  - **BP13: Check code clones and software licenses**, as the agent may have reproduced licensed code, used packages with incompatible licenses or violated license terms
 
 ## Working with AI agents
 
