@@ -1,9 +1,14 @@
 ---
-title: 'AI supported RSE workshop Göttingen, September 2026'
+title: 'Report on the Workshop on AI-supported Research Software Engineering, Göttingen, September 2026'
 tags:
-  - workshop
+  - research software engineering
+  - AI-assisted software development
+  - agentic coding
   - AI agents
-  - RSE practices
+  - large language models
+  - generative AI
+  - best practices
+  - community workshop
 authors:
   - name: Inga Ulusoy
     orcid: 0000-0001-7294-4148
@@ -42,7 +47,7 @@ This report summarizes the workshop on AI-supported Research Software Engineerin
 
 # Keywords
 
-Artificial intelligence, AI agents, AI-assisted programming, AI-supported software development, agentic coding, large language models, report, research software engineering, RSE, deRSE, workshop
+Research software engineering, AI-assisted software development, agentic coding, AI agents, large language models, generative AI, best practices, community workshop
 
 # Introduction
 Recent advancements in agentic AI for software development are fundamentally and drastically changing the way Research Software Engineers (RSEngs) carry out their daily work. Programming tasks, along with aspects of software engineering best practices, are now increasingly supported by AI agents, shifting the focus from code implementation towards planning, requirements elicitation, architectural design and code review. A central aspect lies in the intent, task, and requirements specification at the right level of detail to achieve focused, efficient, and maintainable solutions, while avoiding unnecessarily complex, inconsistent or bloated codebases. 
@@ -53,7 +58,7 @@ The daily work of RSEngs is changing not only through the shift in software deve
 
 In effect, both the fundamental software engineering competencies that researchers need to acquire and the nature of their collaboration with RSEngs are evolving. This includes changes in researchers' technical capabilities, expectations, and support needs, requiring RSEngs to adapt their training, consulting, and collaborative development practices accordingly.
 
-In response to these multifaceted changes and the continued rapid evolution of AI-assisted software development, Interest Group 2 (IG2) of the Alliance Focus on Digitality in Science\cite{ig2} and the German Research Software Engineering Association (de-RSE e.V.)\cite{derse} jointly organized a community workshop on AI-assisted Research Software Engineering, taking place in Göttingen in September 2026. IG2 focuses on the development and use of digital tools in science, including artificial intelligence and machine learning, within the Alliance's broader commitment to digital sovereignty, transparency, reproducibility, and software sustainability. The de-RSE e.V. represents the German Research Software Engineering community at the practitioner level, bringing together professionals engaged in developing research software. 
+In response to these multifaceted changes and the continued rapid evolution of AI-assisted software development, Interest Group 2 (IG2) of the Alliance Focus on Digitality in Science\cite{ig2} and the German Research Software Engineering Association (de-RSE e.V.)\cite{derse} jointly organized a community workshop on AI-supported Research Software Engineering, taking place in Göttingen in September 2026. IG2 focuses on the development and use of digital tools in science, including artificial intelligence and machine learning, within the Alliance's broader commitment to digital sovereignty, transparency, reproducibility, and software sustainability. The de-RSE e.V. represents the German Research Software Engineering community at the practitioner level, bringing together professionals engaged in developing research software. 
 
 The workshop aimed to provide a platform for exchanging experiences with AI coding agents, exploring emerging practices and challenges, and discussing their implications for Research Software Engineering (RSE). As such, the workshop objectives were to (1) foster dialogue and knowledge exchange within the RSE community, (2) assess the current state of the art including opportunities and challenges, and (3) work towards a shared understanding of the capabilities, limitations and appropriate use of these technologies in research software development.
 
