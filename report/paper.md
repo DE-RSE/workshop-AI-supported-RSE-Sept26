@@ -316,68 +316,126 @@ The workshop attracted 93 participants, predominantly research software engineer
 
 # Emerging best practices
 
-- Back to the roots:
-  - Requirements engineering: Good specifications lead to better results
-  - Software validation: Validation, both in terms of the technical and scientific validity, are key
-  - Software verification: Verification ensures technical correctness - how to do if AI writes both code and tests?
+In the following, we discuss emerging best practices, sorted by topic area. Each practice has a citable number and is stated as a short instruction in bold, followed, where needed, by the reason for it or by details on how to implement it:
+
+```text
+BP-<topic area><number>: <what to do> <why, or how to do it>
+```
+
+The table at the end of this section summarizes all practices, together with the level at which each applies and the basis for it.
+
+Note that we only provide general recommendations on how to implement the practices, as this is still an emerging field. For example, it remains an open question how to verify technical correctness when the AI agent writes both the code and the tests.
+
+Research software is also very heterogeneous, ranging from exploratory scripts and prototypes to long-lived community codes and software that critical results or decisions depend on. The practices therefore do not apply to all software to the same extent. For a throwaway prototype or a simple visualization, largely autonomous development ("vibe coding") can be appropriate, while other applications require tight control over every change. The level of control should follow from the consequences of errors, the expected lifetime and reuse of the software, and how easily its results can be checked independently.
+
+## Software quality (SQ)
+
+- Software engineering fundamentals:
+  - **BP-SQ1: Start with requirements engineering**, as good specifications lead to better results
+  - **BP-SQ2: Consider security from the start** by including security requirements in specifications and prompts, and evaluating the generated code against them \cite{GLAS2026104842}
+  - **BP-SQ3: Validate the software** to ensure that it meets the actual research need and is scientifically valid - are we building the right product?
+  - **BP-SQ4: Verify the software** to ensure technical correctness - are we building the product right?, especially if the same agent writes both the code and the tests
+- Code review, testing and security:
+  - **BP-SQ5: Review generated code as untrusted contributions**, since it can look plausible and still be incorrect or insecure
+  - **BP-SQ6: Ask the agent to critically review the code** for aspects of correctness, security, performance, resource use, reliability, maintainability, design, compatibility, ... - and use new contexts for each review
+  - **BP-SQ7: Ask for test suggestions** including edge cases, negative testing, mocking
+  - **BP-SQ8: Automate checks** by turning requirements into tests and running them together with linters and formatters in pre-commit hooks or continuous integration, so that every change by the agent is verified in the same way
+  - **BP-SQ9: Request suggestions for code and architecture improvements**, but decide yourself which ones to adopt, as the agent may propose unnecessary changes
+- Documentation and traceability:
+  - **BP-SQ10: Use meaningful names** for variables, functions, and modules to help both humans and agents understand your code better
+  - **BP-SQ11: Use version control and descriptive commit messages** as checkpoints to track development progress and provide coding agents with context about the code history
+  - **BP-SQ12: Use code documentation and comments** to help both humans and your agent understand the code and its purpose
+  - **BP-SQ13: Let the agent document all steps of the development process**, including the reasoning behind its implementation choices, to ensure reproducibility, transparency, and provenance
+- Dependencies and licensing:
+  - **BP-SQ14: Check software package dependencies**, as the agent may have installed fake packages (package hallucinations \cite{arxiv250119012}, \cite{usenix-package-hallucinations}) with vulnerabilities or malicious code, or may have used outdated packages with known vulnerabilities
+  - **BP-SQ15: Check for code clones and software licenses**, as the agent may have reproduced licensed code, used packages with incompatible licenses or violated license terms
+
+## Working with AI agents (AG)
+
 - Providing structured and standardized content:
-  - Structured prompts: Global and project-specific `agent.md` files and project-specific agent documentation (the latter maintained together with the code)
-  - Structured procedures and procedural knowledge: Skills and MCP for task-specific instructions and tools, that are maintained (together with the code or in their own repo)
-  - Use skills to harness your AI agents
-  - Use clear, well structured, concise, and informative prompts
-- Use planning, documenting the plan and maintaining the plan to keep the changes structured, preferably in small steps and on task
-  - Don’t let the agent write long stretches of code, always little pieces to make sure to stay on the task (“vibe coding”, handing over complete control to agent)
-  - Do not create slop: unnecessarily lengthy or complicated code
+  - **BP-AG1: Provide structured agent instructions** using global and project-specific `AGENTS.md` files and project-specific agent documentation (the latter maintained together with the code)
+  - **BP-AG2: Use skills and MCP to harness your AI agents** as structured procedures and procedural knowledge support provenance and reproducibility; these task-specific instructions and tools are maintained together with the code or in their own repo
+  - **BP-AG3: Use clear, well structured, concise, and informative prompts** by stating the goal, the relevant context, the constraints and the expected output, as the agent otherwise fills the gaps with its own assumptions
+- Planning and control:
+  - **BP-AG4: Use planning**, documenting the plan and maintaining the plan to keep the changes structured and on task
+  - **BP-AG5: Work in small steps** instead of handing over complete control and letting the agent write long stretches of code
+  - **BP-AG6: Keep generated code short and simple**, as unnecessarily lengthy or complicated code (“slop”) is harder to review, understand and maintain
+  - **BP-AG7: Limit what the agent may do** by restricting its permissions, running it in an isolated environment, and keeping control of Git operations and package installations yourself
+  - **BP-AG8: Match the level of control to the application**, from vibe coding for prototypes to close review of every change for critical or long-lived software, and reassess it when the purpose of the software changes
+
+## Human expertise and critical judgment (HE)
+
 - Maintaining RSE skills and understanding of the codebase:
-  - Ask to have code explained and to give reasons why this implementation is better than others or what would be alternatives
-  - Be ready to explain your implementation and why you did it like that
-  - Keep your RSEngs well-trained around AI topics and coding
-- Software security, maintainability and extensibility:
-  - Ask to have code critically reviewed in aspects of correctness, tests, security, performance, reliability, maintainability, design, compatibility … and use new contexts for each review
-  - Ask for test suggestions including edge cases, negative testing, mocking
-  - Request suggestions for code improvements
-  - Use meaningful names to help your agent understand your code better
-  - Use version control and descriptive commit messages as checkpoints to track development progress and provide coding agents with context about the code history.
-  - Use code documentation to help your agent understand the code and its purpose
-  - Use code comments to help your agent understand the code and its purpose
-  - Let the agent document all steps of the development process, including the reasoning behind decisions, to ensure reproducibility and transparency; this is also good for your own understanding and for future developers and for the agent itself, as it can use this information to continue the development process at a later time
-  - Check software package dependencies, as the agent may have installed fake packages (package hallucinations \cite{arxiv250119012}, \cite{usenix-package-hallucinations}) with vulnerabilities or malicious code, or may have used outdated packages with known vulnerabilities
-- Understand the limits of your agent:
-  - Lack of context, coherence or relevance, context poisoning
-  - Varying quality and accuracy depending on provider, model, agentic coding tool, provider settings and harness settings that you have no access to
-  - Hallucinations: Makes up non-existing content or duplicates existing content
-  - Limited creativity (only what is in training data, cutting-edge or non-standard procedures do not receive great suggestions)
-  - Interpretability and explainability can be sometimes lacking
-  - You still need to understand code and requirements to write code - and be good at it if you want to write good code
-  - Check software licenses, as the agent may have used packages with incompatible licenses or may have violated license terms
-- Research data protection:
-  - Do not use sensitive data in prompts, as it is sent to the provider and may be used for training
-  - Use local models or local agentic coding tools if you need to work with sensitive data
-  - Consider using GWDG Academic Cloud service for AI coding, which is hosted in Germany and does not use the data for training
-  - Use mock data or synthetic data for testing and debugging, if you need to work with sensitive data
-- Transparency:
-  - Use the AI Declaration Format within your project \cite{aideclaration2026}
+  - **BP-HE1: Ask the agent to explain the code**, including why this implementation was chosen and what the alternatives are - and check the explanation against the code
+  - **BP-HE2: Be ready to explain your implementation** and the decisions behind it, as you remain responsible for the code
+  - **BP-HE3: Maintain your own coding skills**, as you need them to specify, review and correct what the agent produces
+  - **BP-HE4: Train RSEngs regularly in AI topics and coding**, so that they know current techniques and their risks, as tools and practices change quickly
+- Limits of AI agents:
+  - **BP-HE5: Understand the limits of your agent**, such as:
+    - Missing or misleading context, which leads to incoherent or irrelevant results (context poisoning in the latter case)
+    - Varying quality and accuracy, depending on provider, model, coding tool, and settings that you may not have access to
+    - Hallucinations: invented content such as functions, packages or keywords; or the false assumption that something is missing from the codebase, leading to duplication
+    - Limited creativity (only what is prevalent in training data, cutting-edge or non-standard procedures may not be adequately reflected)
+    - Limited interpretability and explainability
 
-> [!NOTE]
-> **Suggestion:** One way of structuring the best practices would be a table view. We should also number these, which makes each practice citable on its own.
+## Responsible and transparent use (RT)
 
-| No | Practice | Level[^1] | Basis[^2] |
-| -- | -- | -- | -- |
-| BP1 | Review generated code as untrusted contributions | Individual | C, E |
-| BP2 | Keep your RSEngs well trained around AI topics and coding| Institution | C |
-| BP3 | Use skills to harness your AI agents | Individual | - |
-| BP4 | Do not use sensitive data in prompts | Individual | C |
-| BP5 | Use local models or local agentic coding tools if you need to work with sensitive data | Individual | C |
-| BP6 | Consider using GWDG Academic Cloud service for AI coding and sensitive data handling | Institution | C |
-| BP7 | Use mock data or synthetic data, if you need to work with sensitive data | Individual | C |
-| BP8 | Let the agent document all steps of the development process | Project | C |
-| BP9 | Use the AI Declaration Format within your project | Project | C, L |
-| BP10 | Check software licenses, as the agent may have used packages with incompatible licenses or may have violated license terms | Project | C, E |
+- Research data and code protection:
+  - **BP-RT1: Do not expose sensitive or proprietary data to external AI providers**, neither in prompts nor in files the agent can access, as it may be used for training
+  - **BP-RT2: Use locally run models if you need to work with sensitive or proprietary data**
+  - **BP-RT3: Consider using institutionally hosted services for AI coding** that do not use the data for training
+  - **BP-RT4: Use mock data or synthetic data** for testing and debugging, if you need to work with sensitive or proprietary data
+  - **BP-RT5: Do not disclose source code to external AI providers**, if the source code is proprietary or sharing it with third parties is not permitted
+- Transparency and governance:
+  - **BP-RT6: Document AI use and human decisions in your project** transparently from the start, e.g. by using the AI Declaration Format\cite{aideclaration2026}, as this information is hard to reconstruct later, and human creative contributions can matter for copyright protection
+  - **BP-RT7: Agree on rules for AI use** in your team and institution, covering permitted tools and data, dependence on providers, safe default configurations, and the level of scrutiny required for AI-generated contributions
 
+
+## Best practice recommendations table
+
+The below table lists each practice with a citable number, and the level at which each practice applies.
+
+| No | Topic area | Practice | Level[^1] | Basis[^2] |
+| -- | -- | -- | -- | -- |
+| BP-SQ1 | Software quality | Start with requirements engineering | Project | L |
+| BP-SQ2 | Software quality | Consider security from the start | Project | L |
+| BP-SQ3 | Software quality | Validate the software | Project | L |
+| BP-SQ4 | Software quality | Verify the software | Project | L |
+| BP-SQ5 | Software quality | Review generated code as untrusted contributions | Individual | C, E |
+| BP-SQ6 | Software quality | Ask the agent to critically review the code | Individual | C, E |
+| BP-SQ7 | Software quality | Ask for test suggestions | Individual | C, E |
+| BP-SQ8 | Software quality | Automate checks | Project | C, E |
+| BP-SQ9 | Software quality | Request suggestions for code and architecture improvements | Individual | C, E |
+| BP-SQ10 | Software quality | Use meaningful names | Individual | C, E |
+| BP-SQ11 | Software quality | Use version control and descriptive commit messages | Project | C, E |
+| BP-SQ12 | Software quality | Use code documentation and comments | Project | C, E |
+| BP-SQ13 | Software quality | Let the agent document all steps of the development process | Project | C |
+| BP-SQ14 | Software quality | Check software package dependencies | Project | L |
+| BP-SQ15 | Software quality | Check for code clones and software licenses | Project | C, E |
+| BP-AG1 | Working with AI agents | Provide structured agent instructions | Project | L |
+| BP-AG2 | Working with AI agents | Use skills and MCP to harness your AI agents | Project | C, E |
+| BP-AG3 | Working with AI agents | Use clear, well structured, concise, and informative prompts | Individual | L |
+| BP-AG4 | Working with AI agents | Use planning | Individual | L |
+| BP-AG5 | Working with AI agents | Work in small steps | Individual | C, E |
+| BP-AG6 | Working with AI agents | Keep generated code short and simple | Individual | C, E |
+| BP-AG7 | Working with AI agents | Limit what the agent may do | Individual | C, E |
+| BP-AG8 | Working with AI agents | Match the level of control to the application | Project | C, E |
+| BP-HE1 | Human expertise and critical judgment | Ask the agent to explain the code | Individual | C, E |
+| BP-HE2 | Human expertise and critical judgment | Be ready to explain your implementation | Individual | C, E |
+| BP-HE3 | Human expertise and critical judgment | Maintain your own coding skills | Individual | C, E |
+| BP-HE4 | Human expertise and critical judgment | Train RSEngs regularly in AI topics and coding | Institution | C |
+| BP-HE5 | Human expertise and critical judgment | Understand the limits of your agent | Individual | C, E |
+| BP-RT1 | Responsible and transparent use | Do not expose sensitive or proprietary data to external AI providers | Individual, Project | G |
+| BP-RT2 | Responsible and transparent use | Use locally run models if you need to work with sensitive or proprietary data | Individual | G |
+| BP-RT3 | Responsible and transparent use | Consider using institutionally hosted services for AI coding | Institution | G |
+| BP-RT4 | Responsible and transparent use | Use mock data or synthetic data | Individual | G |
+| BP-RT5 | Responsible and transparent use | Do not disclose source code to external AI providers | Individual | G |
+| BP-RT6 | Responsible and transparent use | Document AI use and human decisions in your project | Project | C, L |
+| BP-RT7 | Responsible and transparent use | Agree on rules for AI use | Project, Institution | G |
 
 [^1]: We group the practices by the level at which they apply: 1) the individual researcher, 2) the project or team, and 3) the institution.
 
-[^2]: We indicate the basis for each practice using three levels: (C) Consensus: broad agreement among participants in discussion, with no substantive objections recorded. (E) Experience: observed repeatedly during the hands-on exercises or reported by several participants from their own projects. (L) Literature: supported by published studies or established software-engineering guidance.
+[^2]: We indicate the basis for each practice using four categories: (C) Consensus: broad agreement among participants in discussion, with no substantive objections recorded. (E) Experience: observed repeatedly during the hands-on exercises or reported by several participants from their own projects. (L) Literature: supported by published studies or established software-engineering guidance. (G) Guidelines: derived from institutional guidelines or regulations, not specifically discussed at the workshop.
 
 # Key outcomes and recommendations
 
@@ -391,52 +449,29 @@ A further strength of the workshop was that it brought together experts from dif
 
 The workshop also highlighted the importance of providing opportunities for continued community dialogue and knowledge exchange. Such platforms are particularly valuable given the ongoing discussions around establishing standardized approaches to the effective, responsible, and efficient use of AI.
 
-The workshop also showed that there is still some divergence in how RSEs and researchers use these tools, however it is converging more and more toward Claude Code and general agentic use.
+The workshop also showed that there is still some divergence in how RSEs and researchers use these tools, probably reflecting the large heterogeneity of the field.
 
 # Outlook and Future Initiatives
 
-## Format of Future Events
-
-Based on participant feedback and our own observations, we plan to repeat the workshop in a more interactive format, possibly extended to two full days. Hands-on exercises will get more time and more guidance through walkthroughs. Each hands-on block will end with a concrete outcome to share, such as a finding, a failure case or a point of disagreement.
-
-Groups will be put together deliberately so that participants with different backgrounds, career stages and tool preferences work together, including during breaks. We also plan to give all groups a small set of shared, open-ended questions to discuss and report back on. This should help identify common challenges and strengthen the sense of community.
-
-We will evaluate facilitation formats suited to this, such as:
-
-- **Fishbowl discussions**: an open, rotating discussion circle in which participants can step in at any time
-- **Structured debates**: groups argue for and against a given approach, then switch sides
-- **1-2-4-All**: participants think alone, then discuss in pairs, then in groups of four, and finally share with the whole room
-
-## Documenting Outcomes
-
-Rotating note-takers will summarize each session and share the summaries with all participants. This builds a lasting record of the discussions and of practical insights.
-
-## Maintaining Materials
-
-The exercises and materials from this workshop will be reused and published. They will also be revised regularly, because tools and practices in agentic AI change quickly.
-
-## Connecting with the Wider RSE Community
-
-Similar initiatives are emerging in other RSE communities, for example in the Society of Research Software Engineering, US-RSE and Nordic-RSE. We aim to exchange experiences and materials with them rather than duplicate work.
-
-## Activities of the AI4RSE Working Group
-
-*[Briefly describe ongoing or planned activities, e.g. regular meetups, talks at deRSE conferences, shared guidelines, collections of best practices, and how others can join.]*
-
-## Copy rights
-
-One issue that needs clarification is the copyright of AI-generated code.
+- **Format of Future Events**:
+    - Based on participant feedback and our own observations, we plan to repeat the workshop in a more interactive format, possibly extended to two full days. Hands-on exercises will get more time and more guidance through walkthroughs. Each hands-on block will end with a concrete outcome to share, such as a finding, a failure case or a point of disagreement.
+    - Groups will be put together deliberately so that participants with different backgrounds, career stages and tool preferences work together, including during breaks. We also plan to give all groups a small set of shared, open-ended questions to discuss and report back on. This should help identify common challenges and strengthen the sense of community.
+    - We will evaluate facilitation formats suited to this, such as:
+        - **Fishbowl discussions**: an open, rotating discussion circle in which participants can step in at any time
+        - **Structured debates**: groups argue for and against a given approach, then switch sides
+        - **1-2-4-All**: participants think alone, then discuss in pairs, then in groups of four, and finally share with the whole room
+- **Documenting Outcomes**: Rotating note-takers will summarize each session and share the summaries with all participants. This builds a lasting record of the discussions and of practical insights.
+- **Maintaining Materials**: The exercises and materials from this workshop will be reused and published. They will also be revised regularly, because tools and practices in agentic AI change quickly.
+- **Connecting with the Wider RSE Community**: Similar initiatives are emerging in other RSE communities, for example in the Society of Research Software Engineering, US-RSE and Nordic-RSE. We aim to exchange experiences and materials with them rather than duplicate work.
+- **Activities of the AI4RSE Working Group**: *[Briefly describe ongoing or planned activities, e.g. regular meetups, talks at deRSE conferences, shared guidelines, collections of best practices, and how others can join.]*
+- **Copy rights**: One issue that needs clarification is the copyright of AI-generated code.
 
 # Metadata
 
-AI use in the preparation of the manuscript:
-AI was used for proofreading and discussing concepts, and for the evaluation of the demographic and feedback data.
-
-Competing interests
-
-funding
-
-acknowledgements
+- **AI use in the preparation of the manuscript**: AI was used for proofreading, formatting, reviewing passages, discussing concepts, and for the evaluation of the demographic and feedback data.
+- **Competing interests**: Inga Ulusoy, Maxim Scheremetjew and Kim Tuyen Le were members of the workshop organizing team. Kim Tuyen Le, Inga Ulusoy and Maxim Scheremetjew co-presented the hands-on sessions B1, B2 and B4, respectively, which are described in this report. *[To be confirmed by all authors: "The authors declare no other competing interests."]*
+- **Funding**: *[To be completed: funder and grant number, or "This work received no specific funding."]*
+- **Acknowledgements**: We thank all speakers and session presenters for their contributions, and all participants for the open discussions and their feedback. We are grateful for the local support in Göttingen, in particular by Greta Richter and Maxie Gottschling. We also thank the members of the organizing team who are not authors of this report: *[to be completed once the author list is final; organizing team: Stephan Janosch, Inga Ulusoy, Mustafa Dogan, Bernadette Fritzsch, Tuyen Le, Maxim Scheremetjew, Sebastian Nielebock]*.
 
 # Appendix
 
