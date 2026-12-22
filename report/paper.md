@@ -330,22 +330,20 @@ Note that we only provide general recommendations on how to implement the practi
 
 - Software engineering fundamentals:
   - **BP-SQ1: Start with requirements engineering**, as good specifications lead to better results
-  - **BP-SQ2: Consider security from the start** by including security requirements in specifications and prompts, and evaluating the generated code
-  against them \cite{GLAS2026104842}
+  - **BP-SQ2: Consider security from the start** by including security requirements in specifications and prompts, and evaluating the generated code against them \cite{GLAS2026104842}
   - **BP-SQ3: Validate the software** to ensure that it meets the actual research need and is scientifically valid - are we building the right product?
   - **BP-SQ4: Verify the software** to ensure technical correctness - are we building the product right?, especially if the same agent writes both the code and the tests
 - Code review, testing and security:
   - **BP-SQ5: Review generated code as untrusted contributions**, since it can look plausible and still be incorrect or insecure
-  - **BP-SQ6: Ask the agent to critically review the code** for aspects of correctness, security, performance, reliability, maintainability, design, compatibility, ... - and use new contexts for each review
+  - **BP-SQ6: Ask the agent to critically review the code** for aspects of correctness, security, performance, resource use, reliability, maintainability, design, compatibility, ... - and use new contexts for each review
   - **BP-SQ7: Ask for test suggestions** including edge cases, negative testing, mocking
-  - **BP-SQ8: Automate checks** by turning requirements into tests and running them together with linters and formatters in pre-commit hooks or continuous
-  integration, so that every change by the agent is verified in the same way
+  - **BP-SQ8: Automate checks** by turning requirements into tests and running them together with linters and formatters in pre-commit hooks or continuous integration, so that every change by the agent is verified in the same way
   - **BP-SQ9: Request suggestions for code and architecture improvements**, but decide yourself which ones to adopt, as the agent may propose unnecessary changes
 - Documentation and traceability:
-  - **BP-SQ10: Use meaningful names** for variables, functions, and modules to help your agent understand your code better
+  - **BP-SQ10: Use meaningful names** for variables, functions, and modules to help both humans and agents understand your code better
   - **BP-SQ11: Use version control and descriptive commit messages** as checkpoints to track development progress and provide coding agents with context about the code history
-  - **BP-SQ12: Use code documentation and comments** to help your agent understand the code and its purpose
-  - **BP-SQ13: Let the agent document all steps of the development process**, including the reasoning behind decisions, to ensure reproducibility, transparency, and provenance
+  - **BP-SQ12: Use code documentation and comments** to help both humans and your agent understand the code and its purpose
+  - **BP-SQ13: Let the agent document all steps of the development process**, including the reasoning behind its implementation choices, to ensure reproducibility, transparency, and provenance
 - Dependencies and licensing:
   - **BP-SQ14: Check software package dependencies**, as the agent may have installed fake packages (package hallucinations \cite{arxiv250119012}, \cite{usenix-package-hallucinations}) with vulnerabilities or malicious code, or may have used outdated packages with known vulnerabilities
   - **BP-SQ15: Check for code clones and software licenses**, as the agent may have reproduced licensed code, used packages with incompatible licenses or violated license terms
@@ -358,10 +356,9 @@ Note that we only provide general recommendations on how to implement the practi
   - **BP-AG3: Use clear, well structured, concise, and informative prompts** by stating the goal, the relevant context, the constraints and the expected output, as the agent otherwise fills the gaps with its own assumptions
 - Planning and control:
   - **BP-AG4: Use planning**, documenting the plan and maintaining the plan to keep the changes structured and on task
-  - **BP-AG5: Work in small steps** instead of letting the agent write long stretches of code (handing over complete control to the agent)
+  - **BP-AG5: Work in small steps** instead of handing over complete control and letting the agent write long stretches of code
   - **BP-AG6: Keep generated code short and simple**, as unnecessarily lengthy or complicated code (“slop”) is harder to review, understand and maintain
-  - **BP-AG7: Limit what the agent may do** by restricting its permissions, running it in an isolated environment, and keeping control of Git operations
-  and package installations yourself
+  - **BP-AG7: Limit what the agent may do** by restricting its permissions, running it in an isolated environment, and keeping control of Git operations and package installations yourself
 
 ## Human expertise and critical judgment (HE)
 
@@ -375,7 +372,7 @@ Note that we only provide general recommendations on how to implement the practi
     - Missing or misleading context, which leads to incoherent or irrelevant results (context poisoning in the latter case)
     - Varying quality and accuracy, depending on provider, model, coding tool, and settings that you may not have access to
     - Hallucinations: invented content such as functions, packages or keywords; or the false assumption that something is missing from the codebase, leading to duplication
-    - Limited creativity (only what is prevalent in training data, cutting-edge or non-standard procedures will not be adequately reflected)
+    - Limited creativity (only what is prevalent in training data, cutting-edge or non-standard procedures may not be adequately reflected)
     - Limited interpretability and explainability
 
 ## Responsible and transparent use (RT)
@@ -387,8 +384,8 @@ Note that we only provide general recommendations on how to implement the practi
   - **BP-RT4: Use mock data or synthetic data** for testing and debugging, if you need to work with sensitive or proprietary data
   - **BP-RT5: Do not disclose source code to external AI providers**, if the source code is proprietary or sharing it with third parties is not permitted
 - Transparency and governance:
-  - **BP-RT6: Declare AI use and human decisions in your project** transparently from the start, e.g. by using the AI Declaration Format\cite{aideclaration2026}, as this information is hard to reconstruct later, and human creative contributions can matter for copyright protection
-  - **BP-RT7: Agree on rules for AI use** in your team and institution, covering permitted tools and data, safe default configurations, and the level of scrutiny required for AI-generated contributions
+  - **BP-RT6: Document AI use and human decisions in your project** transparently from the start, e.g. by using the AI Declaration Format\cite{aideclaration2026}, as this information is hard to reconstruct later, and human creative contributions can matter for copyright protection
+  - **BP-RT7: Agree on rules for AI use** in your team and institution, covering permitted tools and data, dependence on providers, safe default configurations, and the level of scrutiny required for AI-generated contributions
 
 
 ## Best practice recommendations table
@@ -402,15 +399,15 @@ The below table lists each practice with a citable number, and the level at whic
 | BP3 | Software engineering foundations and code quality | Check software licenses, as the agent may have used packages with incompatible licenses or may have violated license terms | Project | C, E |
 | BP4 | Working with AI agents | Use skills to harness your AI agents | Individual | - |
 | BP5 | Human expertise and critical judgment | Keep your RSEngs well trained around AI topics and coding| Institution | C |
-| BP6 | Responsible and transparent use | Do not use sensitive data in prompts | Individual | C |
-| BP7 | Responsible and transparent use | Use local models or local agentic coding tools if you need to work with sensitive data | Individual | C |
-| BP8 | Responsible and transparent use | Consider using GWDG Academic Cloud service for AI coding and sensitive data handling | Institution | C |
-| BP9 | Responsible and transparent use | Use mock data or synthetic data, if you need to work with sensitive data | Individual | C |
+| BP6 | Responsible and transparent use | Do not use sensitive data in prompts | Individual | G |
+| BP7 | Responsible and transparent use | Use local models or local agentic coding tools if you need to work with sensitive data | Individual | G |
+| BP8 | Responsible and transparent use | Consider using GWDG Academic Cloud service for AI coding and sensitive data handling | Institution | G |
+| BP9 | Responsible and transparent use | Use mock data or synthetic data, if you need to work with sensitive data | Individual | G |
 | BP10 | Responsible and transparent use | Use the AI Declaration Format within your project | Project | C, L |
 
 [^1]: We group the practices by the level at which they apply: 1) the individual researcher, 2) the project or team, and 3) the institution.
 
-[^2]: We indicate the basis for each practice using three levels: (C) Consensus: broad agreement among participants in discussion, with no substantive objections recorded. (E) Experience: observed repeatedly during the hands-on exercises or reported by several participants from their own projects. (L) Literature: supported by published studies or established software-engineering guidance.
+[^2]: We indicate the basis for each practice using four categories: (C) Consensus: broad agreement among participants in discussion, with no substantive objections recorded. (E) Experience: observed repeatedly during the hands-on exercises or reported by several participants from their own projects. (L) Literature: supported by published studies or established software-engineering guidance. (G) Guidelines: derived from institutional guidelines or regulations, not specifically discussed at the workshop.
 
 # Key outcomes and recommendations
 
