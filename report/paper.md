@@ -319,7 +319,7 @@ The workshop attracted 93 participants, predominantly research software engineer
 In the following, we discuss emerging best practices, sorted by topic area. Each practice has a citable number and is stated as a short instruction in bold, followed, where needed, by the reason for it or by details on how to implement it:
 
 ```text
-BP-<topic area><number>: <what to do>: <why, or how to do it>
+BP-<topic area><number>: <what to do> <why, or how to do it>
 ```
 
 The table at the end of this section summarizes all practices, together with the level at which each applies and the basis for it.
@@ -329,15 +329,14 @@ Note that we only provide general recommendations on how to implement the practi
 ## Software quality (SQ)
 
 - Software engineering fundamentals:
-  - **BP-SQ1: Start with requirements engineering** as good specifications lead to better results
-  - **BP-SQ2: Validate the software** to ensures that the software meets the actual research need and is scientifically valid - are we building the right product?
-  - **BP-SQ3: Verify the software** to ensures technical correctness - are we building the product right?
+  - **BP-SQ1: Start with requirements engineering**, as good specifications lead to better results
+  - **BP-SQ2: Validate the software** to ensure that it meets the actual research need and is scientifically valid - are we building the right product?
+  - **BP-SQ3: Verify the software** to ensure technical correctness - are we building the product right?, especially if the same agent writes both the code and the tests
 - Code review, testing and security:
-  - **BP-SQ4: Review generated code as untrusted contributions** as it can look plausible and still be incorrect or insecure
-  - **BP-SQ5: Ask the agent to critically review the code** for correctness, tests, security, performance, reliability, maintainability, design, compatibility, ... - and use new contexts for each review
+  - **BP-SQ4: Review generated code as untrusted contributions**, as it can look plausible and still be incorrect or insecure
+  - **BP-SQ5: Ask the agent to critically review the code** for aspects of correctness, security, performance, reliability, maintainability, design, compatibility, ... - and use new contexts for each review
   - **BP-SQ6: Ask for test suggestions** including edge cases, negative testing, mocking
-  - **BP-SQ7: Request suggestions for code and architecture improvements** but decide yourself which ones to adopt, as the agent may propose unnecessary
-    changes
+  - **BP-SQ7: Request suggestions for code and architecture improvements**, but decide yourself which ones to adopt, as the agent may propose unnecessary changes
 - Documentation and traceability:
   - **BP-SQ8: Use meaningful names** for variables, functions, and modules to help your agent understand your code better
   - **BP-SQ9: Use version control and descriptive commit messages** as checkpoints to track development progress and provide coding agents with context about the code history
@@ -345,18 +344,18 @@ Note that we only provide general recommendations on how to implement the practi
   - **BP-SQ11: Let the agent document all steps of the development process**, including the reasoning behind decisions, to ensure reproducibility, transparency, and provenance
 - Dependencies and licensing:
   - **BP-SQ12: Check software package dependencies**, as the agent may have installed fake packages (package hallucinations \cite{arxiv250119012}, \cite{usenix-package-hallucinations}) with vulnerabilities or malicious code, or may have used outdated packages with known vulnerabilities
-  - **BP-SQ13: Check code clones and software licenses**, as the agent may have reproduced licensed code, used packages with incompatible licenses or violated license terms
+  - **BP-SQ13: Check for code clones and software licenses**, as the agent may have reproduced licensed code, used packages with incompatible licenses or violated license terms
 
 ## Working with AI agents (AG)
 
 - Providing structured and standardized content:
   - **BP-AG1: Provide structured agent instructions** using global and project-specific `AGENTS.md` files and project-specific agent documentation (the latter maintained together with the code)
-  - **BP-AG2: Use skills and MCP to harness your AI agents** as structured procedures and procedural knowledge for task-specific instructions and tools, that are maintained (together with the code or in their own repo)
+  - **BP-AG2: Use skills and MCP to harness your AI agents** as structured procedures and procedural knowledge support provenance and reproducibility; these task-specific instructions and tools are maintained together with the code or in their own repo
   - **BP-AG3: Use clear, well structured, concise, and informative prompts** by stating the goal, the relevant context, the constraints and the expected output, as the agent otherwise fills the gaps with its own assumptions
 - Planning and working in small steps:
   - **BP-AG4: Use planning**, documenting the plan and maintaining the plan to keep the changes structured and on task
-  - **BP-AG5: Don’t let the agent write long stretches of code** (“vibe coding”, handing over complete control to the agent), but work in small steps
-  - **BP-AG6: Keep generated code short and simple**, avoid unnecessarily lengthy or complicated code (“slop”), as it is harder to review, understand and maintain
+  - **BP-AG5: Work in small steps** instead of letting the agent write long stretches of code (“vibe coding”, handing over complete control to the agent), but work in small steps
+  - **BP-AG6: Keep generated code short and simple**, as unnecessarily lengthy or complicated code (“slop”) is harder to review, understand and maintain
 
 ## Human expertise and critical judgment
 
