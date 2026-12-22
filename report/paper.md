@@ -402,36 +402,36 @@ The below table lists each practice with a citable number, and the level at whic
 | BP-SQ3 | Software quality | Validate the software | Project | L |
 | BP-SQ4 | Software quality | Verify the software | Project | L |
 | BP-SQ5 | Software quality | Review generated code as untrusted contributions | Individual | C, E |
-| BP-SQ6 | Software quality | Ask the agent to critically review the code | Individual | - |
-| BP-SQ7 | Software quality | Ask for test suggestions | Individual | - |
-| BP-SQ8 | Software quality | Automate checks | Project | - |
-| BP-SQ9 | Software quality | Request suggestions for code and architecture improvements | Individual | - |
-| BP-SQ10 | Software quality | Use meaningful names | Individual | - |
-| BP-SQ11 | Software quality | Use version control and descriptive commit messages | Project | - |
-| BP-SQ12 | Software quality | Use code documentation and comments | Project | - |
+| BP-SQ6 | Software quality | Ask the agent to critically review the code | Individual | C, E |
+| BP-SQ7 | Software quality | Ask for test suggestions | Individual | C, E |
+| BP-SQ8 | Software quality | Automate checks | Project | C, E |
+| BP-SQ9 | Software quality | Request suggestions for code and architecture improvements | Individual | C, E |
+| BP-SQ10 | Software quality | Use meaningful names | Individual | C, E |
+| BP-SQ11 | Software quality | Use version control and descriptive commit messages | Project | C, E |
+| BP-SQ12 | Software quality | Use code documentation and comments | Project | C, E |
 | BP-SQ13 | Software quality | Let the agent document all steps of the development process | Project | C |
 | BP-SQ14 | Software quality | Check software package dependencies | Project | L |
 | BP-SQ15 | Software quality | Check for code clones and software licenses | Project | C, E |
-| BP-AG1 | Working with AI agents | Provide structured agent instructions | Project | - |
-| BP-AG2 | Working with AI agents | Use skills and MCP to harness your AI agents | Project | - |
-| BP-AG3 | Working with AI agents | Use clear, well structured, concise, and informative prompts | Individual | - |
-| BP-AG4 | Working with AI agents | Use planning | Individual | - |
-| BP-AG5 | Working with AI agents | Work in small steps | Individual | - |
-| BP-AG6 | Working with AI agents | Keep generated code short and simple | Individual | - |
-| BP-AG7 | Working with AI agents | Limit what the agent may do | Individual | - |
-| BP-AG8 | Working with AI agents | Match the level of control to the application | Project | - |
-| BP-HE1 | Human expertise and critical judgment | Ask the agent to explain the code | Individual | - |
-| BP-HE2 | Human expertise and critical judgment | Be ready to explain your implementation | Individual | - |
-| BP-HE3 | Human expertise and critical judgment | Maintain your own coding skills | Individual | - |
+| BP-AG1 | Working with AI agents | Provide structured agent instructions | Project | L |
+| BP-AG2 | Working with AI agents | Use skills and MCP to harness your AI agents | Project | C, E |
+| BP-AG3 | Working with AI agents | Use clear, well structured, concise, and informative prompts | Individual | L |
+| BP-AG4 | Working with AI agents | Use planning | Individual | L |
+| BP-AG5 | Working with AI agents | Work in small steps | Individual | C, E |
+| BP-AG6 | Working with AI agents | Keep generated code short and simple | Individual | C, E |
+| BP-AG7 | Working with AI agents | Limit what the agent may do | Individual | C, E |
+| BP-AG8 | Working with AI agents | Match the level of control to the application | Project | C, E |
+| BP-HE1 | Human expertise and critical judgment | Ask the agent to explain the code | Individual | C, E |
+| BP-HE2 | Human expertise and critical judgment | Be ready to explain your implementation | Individual | C, E |
+| BP-HE3 | Human expertise and critical judgment | Maintain your own coding skills | Individual | C, E |
 | BP-HE4 | Human expertise and critical judgment | Train RSEngs regularly in AI topics and coding | Institution | C |
-| BP-HE5 | Human expertise and critical judgment | Understand the limits of your agent | Individual | - |
+| BP-HE5 | Human expertise and critical judgment | Understand the limits of your agent | Individual | C, E |
 | BP-RT1 | Responsible and transparent use | Do not expose sensitive or proprietary data to external AI providers | Individual, Project | G |
 | BP-RT2 | Responsible and transparent use | Use locally run models if you need to work with sensitive or proprietary data | Individual | G |
 | BP-RT3 | Responsible and transparent use | Consider using institutionally hosted services for AI coding | Institution | G |
 | BP-RT4 | Responsible and transparent use | Use mock data or synthetic data | Individual | G |
 | BP-RT5 | Responsible and transparent use | Do not disclose source code to external AI providers | Individual | G |
 | BP-RT6 | Responsible and transparent use | Document AI use and human decisions in your project | Project | C, L |
-| BP-RT7 | Responsible and transparent use | Agree on rules for AI use | Project, Institution | - |
+| BP-RT7 | Responsible and transparent use | Agree on rules for AI use | Project, Institution | G |
 
 [^1]: We group the practices by the level at which they apply: 1) the individual researcher, 2) the project or team, and 3) the institution.
 
@@ -449,7 +449,7 @@ A further strength of the workshop was that it brought together experts from dif
 
 The workshop also highlighted the importance of providing opportunities for continued community dialogue and knowledge exchange. Such platforms are particularly valuable given the ongoing discussions around establishing standardized approaches to the effective, responsible, and efficient use of AI.
 
-The workshop also showed that there is still some divergence in how RSEs and researchers use these tools, however it is converging more and more toward Claude Code and general agentic use.
+The workshop also showed that there is still some divergence in how RSEs and researchers use these tools, probably reflecting the large heterogeneity of the field.
 
 # Outlook and Future Initiatives
 
