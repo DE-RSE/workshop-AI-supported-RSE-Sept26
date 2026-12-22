@@ -1,0 +1,54 @@
+\pdfoutput=1
+% Generated from report/paper.md by `make tex`. Re-running overwrites this file.
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{longtable,booktabs,array,calc}
+\usepackage{caption}
+\usepackage[normalem]{ulem}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage{authblk}
+\usepackage{xcolor}
+\usepackage{xurl}
+\usepackage[colorlinks,allcolors=blue!50!black]{hyperref}
+\usepackage{footnotehyper}
+\usepackage{orcidlink}
+\makesavenoteenv{longtable}
+
+% Helpers used by pandoc's LaTeX output
+\providecommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\newcounter{none}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt plus 2pt minus 1pt}
+\setlength{\emergencystretch}{3em}
+\renewcommand\Affilfont{\small}
+
+\title{$title$}
+$for(authors)$
+\author[$authors.affiliation$]{$authors.name$$if(authors.orcid)$\,\orcidlink{$authors.orcid$}$endif$$if(authors.corresponding)$\thanks{Corresponding author}$endif$}
+$endfor$
+$for(affiliations)$
+\affil[$affiliations.index$]{$affiliations.name$}
+$endfor$
+\date{$date$}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+$abstract$
+\end{abstract}
+
+$if(keywords)$
+\noindent\textbf{Keywords:} $keywords$
+
+$endif$
+$body$
+
+\end{document}
