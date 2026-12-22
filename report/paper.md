@@ -410,14 +410,10 @@ The workshop also showed that there is still some divergence in how RSEs and res
 
 # Metadata
 
-AI use in the preparation of the manuscript:
-AI was used for proofreading and discussing concepts, and for the evaluation of the demographic and feedback data.
-
-Competing interests
-
-funding
-
-acknowledgements
+- **AI use in the preparation of the manuscript**: AI was used for proofreading, formatting, reviewing passages, discussing concepts, and for the evaluation of the demographic and feedback data.
+- **Competing interests**: Inga Ulusoy, Maxim Scheremetjew and Kim Tuyen Le were members of the workshop organizing team. Kim Tuyen Le, Inga Ulusoy and Maxim Scheremetjew co-presented the hands-on sessions B1, B2 and B4, respectively, which are described in this report. *[To be confirmed by all authors: "The authors declare no other competing interests."]*
+- **Funding**: *[To be completed: funder and grant number, or "This work received no specific funding."]*
+- **Acknowledgements**: We thank all speakers and session presenters for their contributions, and all participants for the open discussions and their feedback. We are grateful for the local support in Göttingen, in particular by Greta Richter and Maxie Gottschling. We also thank the members of the organizing team who are not authors of this report: *[to be completed once the author list is final; organizing team: Stephan Janosch, Inga Ulusoy, Mustafa Dogan, Bernadette Fritzsch, Tuyen Le, Maxim Scheremetjew, Sebastian Nielebock]*.
 
 # Appendix
 
