@@ -372,15 +372,16 @@ Note that we only provide general recommendations on how to implement the practi
     - Limited creativity (only what is prevalent in training data, cutting-edge or non-standard procedures will not be adequately reflected)
     - Limited interpretability and explainability
 
-## Responsible and transparent use
+## Responsible and transparent use (RT)
 
-- Research data protection:
-  - Do not use sensitive data in prompts, as it is sent to the provider and may be used for training
-  - Use local models or local agentic coding tools if you need to work with sensitive data
-  - Consider using GWDG Academic Cloud service for AI coding, which is hosted in Germany and does not use the data for training
-  - Use mock data or synthetic data for testing and debugging, if you need to work with sensitive data
+- Research data and code protection:
+  - **BP-RT1: Do not use sensitive or proprietary data in prompts or in files the agent can access**, as it is sent to the provider and may be used for training
+  - **BP-RT2: Use locally run models** if you need to work with sensitive or proprietary data
+  - **BP-RT3: Consider using institutionally hosted services for AI coding** that do not use the data for training
+  - **BP-RT4: Use mock data or synthetic data** for testing and debugging, if you need to work with sensitive or proprietary data
+  - **BP-RT5: Do not disclose source code to external AI providers**, if the source code is proprietary or sharing it with third parties is not permitted
 - Transparency:
-  - Use the AI Declaration Format within your project \cite{aideclaration2026}
+  - **BP-RT6: Declare AI use in your project** to document AI contributions transparently from the start, e.g. by using the AI Declaration Format\cite{aideclaration2026}, as this information is hard to reconstruct later
 
 
 ## Best practice recommendations table
