@@ -589,6 +589,6 @@ Caption: Overall feedback on the sessions and materials of the 18 respondents.
 The additional overall feedback for overall satisfaction was again very positive, almost all respondents recommending the course (except 2), and a good balance of theoretical and practical content. Many respondents have not used the tools or concepts before the session, and were confident that they would continue to use them (13).
 
 ![img](../notebooks/feedback_day2_questions.png)
-Caption: Additional feedback questions for day 1.
+Caption: Additional feedback questions for day 2.
 
 In the free-text feedback, respondents noted that some more guidance with the materials would have helped, and more time with walkthroughs presenting the solutions. Respondents liked the teaching material and resources that were provided.
