@@ -316,23 +316,14 @@ The workshop attracted 93 participants, predominantly research software engineer
 
 # Emerging best practices
 
+**Software engineering foundations and code quality**
+
 - Back to the roots:
   - Requirements engineering: Good specifications lead to better results
   - Software validation: Validation, both in terms of the technical and scientific validity, are key
   - Software verification: Verification ensures technical correctness - how to do if AI writes both code and tests?
-- Providing structured and standardized content:
-  - Structured prompts: Global and project-specific `agent.md` files and project-specific agent documentation (the latter maintained together with the code)
-  - Structured procedures and procedural knowledge: Skills and MCP for task-specific instructions and tools, that are maintained (together with the code or in their own repo)
-  - Use skills to harness your AI agents
-  - Use clear, well structured, concise, and informative prompts
-- Use planning, documenting the plan and maintaining the plan to keep the changes structured, preferably in small steps and on task
-  - Don’t let the agent write long stretches of code, always little pieces to make sure to stay on the task (“vibe coding”, handing over complete control to agent)
-  - Do not create slop: unnecessarily lengthy or complicated code
-- Maintaining RSE skills and understanding of the codebase:
-  - Ask to have code explained and to give reasons why this implementation is better than others or what would be alternatives
-  - Be ready to explain your implementation and why you did it like that
-  - Keep your RSEngs well-trained around AI topics and coding
 - Software security, maintainability and extensibility:
+  - Review generated code as untrusted contributions
   - Ask to have code critically reviewed in aspects of correctness, tests, security, performance, reliability, maintainability, design, compatibility … and use new contexts for each review
   - Ask for test suggestions including edge cases, negative testing, mocking
   - Request suggestions for code improvements
@@ -342,14 +333,35 @@ The workshop attracted 93 participants, predominantly research software engineer
   - Use code comments to help your agent understand the code and its purpose
   - Let the agent document all steps of the development process, including the reasoning behind decisions, to ensure reproducibility and transparency; this is also good for your own understanding and for future developers and for the agent itself, as it can use this information to continue the development process at a later time
   - Check software package dependencies, as the agent may have installed fake packages (package hallucinations \cite{arxiv250119012}, \cite{usenix-package-hallucinations}) with vulnerabilities or malicious code, or may have used outdated packages with known vulnerabilities
+  - Check software licenses, as the agent may have used packages with incompatible licenses or may have violated license terms
+
+**Working with AI agents**
+
+- Providing structured and standardized content:
+  - Structured prompts: Global and project-specific `agent.md` files and project-specific agent documentation (the latter maintained together with the code)
+  - Structured procedures and procedural knowledge: Skills and MCP for task-specific instructions and tools, that are maintained (together with the code or in their own repo)
+  - Use skills to harness your AI agents
+  - Use clear, well structured, concise, and informative prompts
+- Use planning, documenting the plan and maintaining the plan to keep the changes structured, preferably in small steps and on task
+  - Don’t let the agent write long stretches of code, always little pieces to make sure to stay on the task (“vibe coding”, handing over complete control to agent)
+  - Do not create slop: unnecessarily lengthy or complicated code
+
+**Human expertise and critical judgment**
+
+- Maintaining RSE skills and understanding of the codebase:
+  - Ask to have code explained and to give reasons why this implementation is better than others or what would be alternatives
+  - Be ready to explain your implementation and why you did it like that
+  - Keep your RSEngs well-trained around AI topics and coding
+  - You still need to understand code and requirements to write code - and be good at it if you want to write good code
 - Understand the limits of your agent:
   - Lack of context, coherence or relevance, context poisoning
   - Varying quality and accuracy depending on provider, model, agentic coding tool, provider settings and harness settings that you have no access to
   - Hallucinations: Makes up non-existing content or duplicates existing content
   - Limited creativity (only what is in training data, cutting-edge or non-standard procedures do not receive great suggestions)
   - Interpretability and explainability can be sometimes lacking
-  - You still need to understand code and requirements to write code - and be good at it if you want to write good code
-  - Check software licenses, as the agent may have used packages with incompatible licenses or may have violated license terms
+
+**Responsible and transparent use**
+
 - Research data protection:
   - Do not use sensitive data in prompts, as it is sent to the provider and may be used for training
   - Use local models or local agentic coding tools if you need to work with sensitive data
@@ -361,18 +373,18 @@ The workshop attracted 93 participants, predominantly research software engineer
 > [!NOTE]
 > **Suggestion:** One way of structuring the best practices would be a table view. We should also number these, which makes each practice citable on its own.
 
-| No | Practice | Level[^1] | Basis[^2] |
-| -- | -- | -- | -- |
-| BP1 | Review generated code as untrusted contributions | Individual | C, E |
-| BP2 | Keep your RSEngs well trained around AI topics and coding| Institution | C |
-| BP3 | Use skills to harness your AI agents | Individual | - |
-| BP4 | Do not use sensitive data in prompts | Individual | C |
-| BP5 | Use local models or local agentic coding tools if you need to work with sensitive data | Individual | C |
-| BP6 | Consider using GWDG Academic Cloud service for AI coding and sensitive data handling | Institution | C |
-| BP7 | Use mock data or synthetic data, if you need to work with sensitive data | Individual | C |
-| BP8 | Let the agent document all steps of the development process | Project | C |
-| BP9 | Use the AI Declaration Format within your project | Project | C, L |
-| BP10 | Check software licenses, as the agent may have used packages with incompatible licenses or may have violated license terms | Project | C, E |
+| No | Topic area | Practice | Level[^1] | Basis[^2] |
+| -- | -- | -- | -- | -- |
+| BP1 | Software engineering foundations and code quality | Review generated code as untrusted contributions | Individual | C, E |
+| BP2 | Software engineering foundations and code quality | Let the agent document all steps of the development process | Project | C |
+| BP3 | Software engineering foundations and code quality | Check software licenses, as the agent may have used packages with incompatible licenses or may have violated license terms | Project | C, E |
+| BP4 | Working with AI agents | Use skills to harness your AI agents | Individual | - |
+| BP5 | Human expertise and critical judgment | Keep your RSEngs well trained around AI topics and coding| Institution | C |
+| BP6 | Responsible and transparent use | Do not use sensitive data in prompts | Individual | C |
+| BP7 | Responsible and transparent use | Use local models or local agentic coding tools if you need to work with sensitive data | Individual | C |
+| BP8 | Responsible and transparent use | Consider using GWDG Academic Cloud service for AI coding and sensitive data handling | Institution | C |
+| BP9 | Responsible and transparent use | Use mock data or synthetic data, if you need to work with sensitive data | Individual | C |
+| BP10 | Responsible and transparent use | Use the AI Declaration Format within your project | Project | C, L |
 
 
 [^1]: We group the practices by the level at which they apply: 1) the individual researcher, 2) the project or team, and 3) the institution.
