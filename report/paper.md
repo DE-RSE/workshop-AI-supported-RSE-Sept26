@@ -326,6 +326,8 @@ The table at the end of this section summarizes all practices, together with the
 
 Note that we only provide general recommendations on how to implement the practices, as this is still an emerging field. For example, it remains an open question how to verify technical correctness when the AI agent writes both the code and the tests.
 
+Research software is also very heterogeneous, ranging from exploratory scripts and prototypes to long-lived community codes and software that critical results or decisions depend on. The practices therefore do not apply to all software to the same extent. For a throwaway prototype or a simple visualization, largely autonomous development ("vibe coding") can be appropriate, while other applications require tight control over every change. The level of control should follow from the consequences of errors, the expected lifetime and reuse of the software, and how easily its results can be checked independently.
+
 ## Software quality (SQ)
 
 - Software engineering fundamentals:
@@ -359,6 +361,7 @@ Note that we only provide general recommendations on how to implement the practi
   - **BP-AG5: Work in small steps** instead of handing over complete control and letting the agent write long stretches of code
   - **BP-AG6: Keep generated code short and simple**, as unnecessarily lengthy or complicated code (“slop”) is harder to review, understand and maintain
   - **BP-AG7: Limit what the agent may do** by restricting its permissions, running it in an isolated environment, and keeping control of Git operations and package installations yourself
+  - **BP-AG8: Match the level of control to the application**, from vibe coding for prototypes to close review of every change for critical or long-lived software, and reassess it when the purpose of the software changes
 
 ## Human expertise and critical judgment (HE)
 
