@@ -103,7 +103,7 @@ A final question addressed the potential for de-skilling through AI use, challen
 
 ### How Are Scientists Adopting AI Coding Tools? (Elle O’Brien, University of Michigan)
 
-The speaker presented research on how scientists program with generative AI. While the initial hypothesis of this research was that the adoption of AI coding tools would lead to greater uniformity in scientific programming practices, the observations suggest that these practices are instead becoming more heterogeneous. According to surveys conducted by the speaker in July 2024\cite{obrien2025scientists} and August 2025\cite{obrien2026survey}, most scientists relied on general-purpose chatbots rather than dedicated software development tools. Although a follow-up survey in 2026\cite{confident2026agenticai} indicated a shift toward editor- and terminal-based tools, chatbots remained the predominant choice. Their applications ranged from understanding unfamiliar programming languages, frameworks, libraries, and legacy code to navigating changes in research environments, disciplinary conventions, and collaborative practices. Common tasks included data handling, visualization, and debugging. Many scientists reported that they validated AI-generated code by executing it in some form.
+The speaker presented research on how scientists program with generative AI. While the initial hypothesis of this research was that the adoption of AI coding tools would lead to greater uniformity in scientific programming practices, the observations suggest that these practices are instead becoming more heterogeneous. According to surveys conducted by the speaker in July 2024 \cite{obrien2025scientists} and August 2025 \cite{obrien2026survey}, most scientists relied on general-purpose chatbots rather than dedicated software development tools. Although a follow-up survey in 2026 \cite{confident2026agenticai} indicated a shift toward editor- and terminal-based tools, chatbots remained the predominant choice. Their applications ranged from understanding unfamiliar programming languages, frameworks, libraries, and legacy code to navigating changes in research environments, disciplinary conventions, and collaborative practices. Common tasks included data handling, visualization, and debugging. Many scientists reported that they validated AI-generated code by executing it in some form.
 
 The speaker suggested that novice and experienced programmers employ AI coding tools differently: while beginners tend to seek assistance with tasks they cannot accomplish independently, experienced programmers tend to delegate tasks in areas in which they are already confident\cite{obrien2025scientists}.
 
@@ -143,7 +143,8 @@ The second example was Claw Code\cite{jin2026clawcode}, a project inspired by Cl
 
 In closing, the speaker emphasized that the value of software extends beyond its source code and includes its maintenance, support, and community. Challenges arising from AI-assisted software rewrites should therefore not be considered exclusively from a legal perspective but should also be discussed and addressed collectively within the open-source community.
 
-[Discussion is missing as video recording for Tobias was missing]
+> [!NOTE]
+> **TODO:** Discussion is missing, as no recording of Tobias was made, and I did not note down the Q&A in the end.
 
 ### Insecure by Design? A Human-Centric Security Perspective on AI-Assisted Software Development (Magdalena Glas, University of Regensburg)
 
@@ -169,7 +170,7 @@ In the following, we summarize the practical experiences for each hands-on sessi
 
 #### A1: Building software by talking to AI - and making it run faster (Jaison Lewis, Anja Gerbes, GWDG)
 
-The 90-minute hands-on session comprised two parts: (i) building software through natural-language interactions with the OpenCode coding agent, using two models (Mistral and GLM) provided through SAIA; and (ii) profiling, instrumenting, and automatically optimizing research software using PASCIT, an AI-powered performance engineering toolkit. The session was attended by approximately **??** participants.
+The 90-minute hands-on session comprised two parts: (i) building software through natural-language interactions with the OpenCode coding agent, using two models (Mistral and GLM) provided through SAIA; and (ii) profiling, instrumenting, and automatically optimizing research software using PASCIT, an AI-powered performance engineering toolkit. The session was attended by approximately 20 participants.
 
 The first part introduced participants to vibe coding, agentic coding, the core development loop, and key safety practices: working in small steps, using scoped prompts, committing frequently, and maintaining human review. The development environment was preconfigured in a JupyterHub-hosted container, so participants only needed their SAIA API keys.
 
@@ -288,7 +289,7 @@ Based on the participants' backgrounds and experience levels reported in the pre
 
 The session was structured in three parts: a 10-minute introductory presentation, a 75-minute hands-on exercise in which participants applied the concepts presented, and a 5-minute wrap-up. The presentation was well received but took longer than planned (approximately 15–20 minutes), which reduced the time available for the exercise. The exercise was designed to fit within 75 minutes, assuming that participants would set up their development environment and software project before the workshop. Participants were reminded of this requirement by email two weeks in advance, verbally during the workshop kick-off on day 1, on the session pad \cite{gwdg2026b4pad}, and in the exercise instructions, which were also shared in advance.
 
-Nevertheless, most participants had not completed the setup beforehand, which cost them at least 10 minutes. Consequently, most participants did not complete the exercise within the allotted time, as also reflected in the post-workshop survey (see Section TODO). Anticipating this, the presenters provided solutions and explanations for both exercises so that participants could continue working independently after the session. For future workshops, the presenters plan to provide more detailed setup instructions and to allocate time for a guided setup at the beginning of the session.
+Nevertheless, most participants had not completed the setup beforehand, which cost them at least 10 minutes. Consequently, most participants did not complete the exercise within the allotted time, as also reflected in the post-workshop survey (see Appendix). Anticipating this, the presenters provided solutions and explanations for both exercises so that participants could continue working independently after the session. For future workshops, the presenters plan to provide more detailed setup instructions and to allocate time for a guided setup at the beginning of the session.
 
 Although the exercises were designed to be tool-agnostic, some steps, such as project planning, took longer than expected. Response times depend strongly on the chosen model and its reasoning effort. Future exercises should therefore include recommendations on suitable models and effort levels, and their timing should account for these differences.
 
