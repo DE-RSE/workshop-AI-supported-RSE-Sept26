@@ -316,7 +316,9 @@ The workshop attracted 93 participants, predominantly research software engineer
 
 # Emerging best practices
 
-**Software engineering foundations and code quality**
+In the following, we discuss emerging best practices, sorted by topic area. The practices are then linked together in a table below together with the level at which each applies and the basis for it.
+
+## Software engineering foundations and code quality
 
 - Back to the roots:
   - Requirements engineering: Good specifications lead to better results
@@ -335,7 +337,7 @@ The workshop attracted 93 participants, predominantly research software engineer
   - Check software package dependencies, as the agent may have installed fake packages (package hallucinations \cite{arxiv250119012}, \cite{usenix-package-hallucinations}) with vulnerabilities or malicious code, or may have used outdated packages with known vulnerabilities
   - Check software licenses, as the agent may have used packages with incompatible licenses or may have violated license terms
 
-**Working with AI agents**
+## Working with AI agents
 
 - Providing structured and standardized content:
   - Structured prompts: Global and project-specific `agent.md` files and project-specific agent documentation (the latter maintained together with the code)
@@ -346,7 +348,7 @@ The workshop attracted 93 participants, predominantly research software engineer
   - Don’t let the agent write long stretches of code, always little pieces to make sure to stay on the task (“vibe coding”, handing over complete control to agent)
   - Do not create slop: unnecessarily lengthy or complicated code
 
-**Human expertise and critical judgment**
+## Human expertise and critical judgment
 
 - Maintaining RSE skills and understanding of the codebase:
   - Ask to have code explained and to give reasons why this implementation is better than others or what would be alternatives
@@ -360,7 +362,7 @@ The workshop attracted 93 participants, predominantly research software engineer
   - Limited creativity (only what is in training data, cutting-edge or non-standard procedures do not receive great suggestions)
   - Interpretability and explainability can be sometimes lacking
 
-**Responsible and transparent use**
+## Responsible and transparent use
 
 - Research data protection:
   - Do not use sensitive data in prompts, as it is sent to the provider and may be used for training
@@ -370,8 +372,10 @@ The workshop attracted 93 participants, predominantly research software engineer
 - Transparency:
   - Use the AI Declaration Format within your project \cite{aideclaration2026}
 
-> [!NOTE]
-> **Suggestion:** One way of structuring the best practices would be a table view. We should also number these, which makes each practice citable on its own.
+
+## Best practice recommendations table
+
+The below table lists each practice with a citable number, and the level at which each practice applies.
 
 | No | Topic area | Practice | Level[^1] | Basis[^2] |
 | -- | -- | -- | -- | -- |
