@@ -34,11 +34,11 @@ affiliations:
 date: 02 November 2026
 bibliography: paper.bib
 ---
-Plan to submit to https://riojournal.com/
+Plan to publish on arxiv, collect community reviews, possibly submit to https://riojournal.com/
 
 # Abstract
 
-This report summarizes the workshop on AI-supported Research Software Engineering (RSE) organized by the Interest Group 2 (IG2) of the Alliance Focus on Digitality in Science and the German Research Software Engineering Association (de-RSE e.V.). The workshop aimed to facilitate a community-level exchange on the emerging practices, challenges, and implications of AI-assisted programming and agentic coding for RSE. The report provides an overview of the current state of the field, including practical experiences, discussions, and key outcomes from the workshop. It serves as a foundation for future community-driven initiatives, training activities, and the development of best practices for AI-assisted RSE.
+This report summarizes the workshop on AI-supported Research Software Engineering (RSE) organized by the Interest Group 2 (IG2) of the Alliance Focus on Digitality in Science and the German Research Software Engineering Association (de-RSE e.V.). The workshop aimed to facilitate a community-level exchange on the emerging practices, challenges, and implications of AI-assisted programming and agentic coding for RSE. The report provides an overview of the current state of the field, including practical experiences, discussions, and key outcomes from the workshop. It serves as a foundation for future community-driven initiatives, training activities, and the development of best practices for AI-assisted RSE; and as a record of the current state of RSE during this fast-paced development of the field.
 
 # Keywords
 
