@@ -395,37 +395,18 @@ The workshop also showed that there is still some divergence in how RSEs and res
 
 # Outlook and Future Initiatives
 
-## Format of Future Events
-
-Based on participant feedback and our own observations, we plan to repeat the workshop in a more interactive format, possibly extended to two full days. Hands-on exercises will get more time and more guidance through walkthroughs. Each hands-on block will end with a concrete outcome to share, such as a finding, a failure case or a point of disagreement.
-
-Groups will be put together deliberately so that participants with different backgrounds, career stages and tool preferences work together, including during breaks. We also plan to give all groups a small set of shared, open-ended questions to discuss and report back on. This should help identify common challenges and strengthen the sense of community.
-
-We will evaluate facilitation formats suited to this, such as:
-
-- **Fishbowl discussions**: an open, rotating discussion circle in which participants can step in at any time
-- **Structured debates**: groups argue for and against a given approach, then switch sides
-- **1-2-4-All**: participants think alone, then discuss in pairs, then in groups of four, and finally share with the whole room
-
-## Documenting Outcomes
-
-Rotating note-takers will summarize each session and share the summaries with all participants. This builds a lasting record of the discussions and of practical insights.
-
-## Maintaining Materials
-
-The exercises and materials from this workshop will be reused and published. They will also be revised regularly, because tools and practices in agentic AI change quickly.
-
-## Connecting with the Wider RSE Community
-
-Similar initiatives are emerging in other RSE communities, for example in the Society of Research Software Engineering, US-RSE and Nordic-RSE. We aim to exchange experiences and materials with them rather than duplicate work.
-
-## Activities of the AI4RSE Working Group
-
-*[Briefly describe ongoing or planned activities, e.g. regular meetups, talks at deRSE conferences, shared guidelines, collections of best practices, and how others can join.]*
-
-## Copy rights
-
-One issue that needs clarification is the copyright of AI-generated code.
+- **Format of Future Events**:
+    - Based on participant feedback and our own observations, we plan to repeat the workshop in a more interactive format, possibly extended to two full days. Hands-on exercises will get more time and more guidance through walkthroughs. Each hands-on block will end with a concrete outcome to share, such as a finding, a failure case or a point of disagreement.
+    - Groups will be put together deliberately so that participants with different backgrounds, career stages and tool preferences work together, including during breaks. We also plan to give all groups a small set of shared, open-ended questions to discuss and report back on. This should help identify common challenges and strengthen the sense of community.
+    - We will evaluate facilitation formats suited to this, such as:
+        - **Fishbowl discussions**: an open, rotating discussion circle in which participants can step in at any time
+        - **Structured debates**: groups argue for and against a given approach, then switch sides
+        - **1-2-4-All**: participants think alone, then discuss in pairs, then in groups of four, and finally share with the whole room
+- **Documenting Outcomes**: Rotating note-takers will summarize each session and share the summaries with all participants. This builds a lasting record of the discussions and of practical insights.
+- **Maintaining Materials**: The exercises and materials from this workshop will be reused and published. They will also be revised regularly, because tools and practices in agentic AI change quickly.
+- **Connecting with the Wider RSE Community**: Similar initiatives are emerging in other RSE communities, for example in the Society of Research Software Engineering, US-RSE and Nordic-RSE. We aim to exchange experiences and materials with them rather than duplicate work.
+- **Activities of the AI4RSE Working Group**: *[Briefly describe ongoing or planned activities, e.g. regular meetups, talks at deRSE conferences, shared guidelines, collections of best practices, and how others can join.]*
+- **Copy rights**: One issue that needs clarification is the copyright of AI-generated code.
 
 # Metadata
 
