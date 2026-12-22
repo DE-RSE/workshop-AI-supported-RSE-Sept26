@@ -73,9 +73,9 @@ The purpose of this report is to document an overview of the current state of th
 
 # Program structure and methods
 
-The program was structured around concrete and practically relevant topics, combining hands-on sessions on the use of agentic coding tools with essential legal, ethical and security considerations. The intent was to adopt a practice-oriented approach, and encourage the exchange of experiences, rather than focusing on broader aspects such as digital sovereignity, cognitive load, or the changing nature of RSE. Therefore, the program was organized around five keynote sessions, representing the different central aspects of the field: Ethical, legal and security considerations, as well as usability and the impact of these tools on research. The practical sessions were divided into two tracks: **A** for beginners in agentic coding and **B** for the more advanced topics.
+The program was structured around concrete and practically relevant topics, combining hands-on sessions on the use of agentic coding tools with essential legal, ethical and security considerations. The intent was to adopt a practice-oriented approach, and encourage the exchange of experiences, rather than focusing on broader aspects such as digital sovereignty, cognitive load, or the changing nature of RSE. Therefore, the program was organized around five keynote sessions, representing the different central aspects of the field: ethical, legal and security considerations, as well as usability and the impact of these tools on research. The practical sessions were divided into two tracks: **A** for beginners in agentic coding and **B** for the more advanced topics.
 
-This division aligned well with the self-reported experience levels collected during registration, as roughly half of the participants rated their level as "Beginner" and the other half as "Advanced". In the **A** sessions, the fundamentals of working with coding agents and different development workflows were presented, where in **B**, software verification, validation, and agent customization were shown; in both tracks with the help of hands-on examples.
+This division aligned well with the self-reported experience levels collected during registration, as roughly half of the participants rated their level as "Beginner" and the other half as "Advanced". In the **A** sessions, the fundamentals of working with coding agents and different development workflows were presented, whereas in **B**, software verification, validation, and agent customization were shown; in both tracks with the help of hands-on examples.
 
 All materials are available online\cite{hifis2026workshop}. The keynote talks were also recorded and are available at \cite{}. The abstracts of the keynote talks and hands-on sessions are given in the appendix and on the event website.
 
@@ -157,15 +157,13 @@ One approach to mitigating these risks is to incorporate security considerations
 
 The subsequent discussion addressed the impact of AI on both the creation and exploitation of security vulnerabilities. The speaker emphasized that AI significantly lowers the barriers to identifying and exploiting vulnerabilities in existing software, while the speed of automated attacks increasingly challenges established detection mechanisms. Regarding the prevalence of vulnerabilities in vibe-coded applications, the discussion highlighted the importance of comparative studies with conventionally developed software to establish whether AI-assisted development leads to higher vulnerability rates. Particular attention was given to the security risks associated with research software. While software that is not publicly deployed has a more limited attack surface, risks such as malicious dependencies arising from package hallucinations remain relevant. Furthermore, research prototypes are often deployed and subsequently left unmaintained, making outdated software stacks an attractive attack surface, particularly within university infrastructures. The discussion also questioned whether AI-generated code is inherently less secure than human-written code. The speaker emphasized that, beyond the quality of individual code contributions, the increasing volume of generated code and the proliferation of dependencies make security oversight more difficult and potentially expand the attack surface. Insecure configurations and insufficiently reviewed defaults constitute additional risks. Finally, the discussion highlighted the importance of designing software under the assumption that errors and vulnerabilities may exist, focusing on containing their potential consequences and maintaining a critical approach to software development regardless of whether AI is involved.
 
-## Hands-on sessions
+## Hands-on sessions: Practical experiences
 
-The hands-on sessions covered a broad spectrum of AI-assisted research software development; from introductory approaches to agentic coding, to advanced methods for integrating, customizing, and controlling AI agents. Participants explored the use of AI throughout the software development lifecycle, including project planning, prototyping, implementation, debugging, documentation, and performance optimization. Beyond code generation, the sessions demonstrated how AI agents can be extended with specialized tools, domain-specific knowledge, and reusable skills, as well as how natural language interfaces can lower the barriers to accessing complex research infrastructures and data.
+The hands-on sessions covered a broad spectrum of AI-assisted research software development: from introductory approaches to agentic coding, to advanced methods for integrating, customizing, and controlling AI agents. Participants explored the use of AI throughout the software development lifecycle, including project planning, prototyping, implementation, debugging, documentation, and performance optimization. Beyond code generation, the sessions demonstrated how AI agents can be extended with specialized tools, domain-specific knowledge, and reusable skills, as well as how natural language interfaces can lower the barriers to accessing complex research infrastructures and data.
 
-A recurring theme across the sessions was the importance of maintaining human oversight and engineering rigor. Particular emphasis was placed on software verification and validation, requirement-driven development, traceability, and the transparent documentation of AI contributions. The development of programming competencies and critical thinking was  emphasized, rather than the mere delegation of tasks to AI. Overall, the sessions illustrated how AI-assisted development can enhance productivity and accessibility together with systematic approaches to ensuring software quality, reliability, reproducibility, and sustainability.
+A recurring theme across the sessions was the importance of maintaining human oversight and engineering rigor. Particular emphasis was placed on software verification and validation, requirement-driven development, traceability, and the transparent documentation of AI contributions. The development of programming competencies and critical thinking was emphasized, rather than the mere delegation of tasks to AI. Overall, the sessions illustrated how AI-assisted development can enhance productivity and accessibility together with systematic approaches to ensuring software quality, reliability, reproducibility, and sustainability.
 
 In the following, we summarize the practical experiences for each hands-on session.
-
-## Practical experiences
 
 ### Day 1: Sessions A1, A2, B1, B2
 
@@ -207,7 +205,7 @@ During the session, participants asked if it is possible to use the framework as
 > [!NOTE]
 > **TODO:** Add one or two sentences about how participants did in the session. I did not attend this session, so I cannot comment on this.
 
-#### B1: Quality assurance in the age of AI (Harald Mack, Tuyen Le, Scientific Software Center, Heidelberg University)
+#### B1: Quality assurance in the age of AI (Harald Mack and Tuyen Le, Scientific Software Center, Heidelberg University)
 
 The ession was attended by approximately 22 participants and lasted 90 minutes, focusing on the verification of AI-assisted software development.
 
@@ -228,7 +226,7 @@ Participants were required to prepare their AI agent harness (e.g. Claude, Codex
 
 The session concluded with an open discussion in which participants shared their experiences and challenges in verifying AI-assisted software development. Key themes included the shift in focus from code to requirements and specifications, its potential impact on the joy of coding, and the need for best practices in behavior-driven development (BDD), which is not yet widely adopted. The discussion also sparked further conversations throughout the workshop, with presenters receiving questions about verification libraries and techniques, as well as the long-term relevance and sustainability of the presented approaches.
 
-#### B2: Hands-on MCP, SKILL.md and RAG: Enhancing AI agents (Inga Ulusoy and Sára Veselá, Scientific Software Center, Heidelberg University and Research Software Engineering team, Charles University Prague)
+#### B2: Hands-on MCP, SKILL.md and RAG: Enhancing AI agents (Inga Ulusoy and Sára Veselá, Scientific Software Center, Heidelberg University and Research Software Engineering team, Charles University, Prague)
 
 This 90-minute session was attended by roughly 25 participants and focused on how to use MCP servers and skills in a research software engineering context.
 
@@ -245,7 +243,11 @@ Most participants were able to follow the instructions and complete the tasks, a
 
 #### A3: AI Declaration Format and AI agent skills for research software engineering (Faruk Diblen, Netherlands eScience Center)
 
-Approximately 20 participants attended this 90-minute session on documenting AI contributions in the software development process. After an introduction to the AI Declaration Format \cite{aideclaration2026}, participants created the required YAML files in their own repositories using both the command-line interface (CLI) and the web tool. The Research Software Engineering agent skills \cite{diblen2026rseng} were then introduced, and participants installed and tested them. The session concluded with a discussion of the vocabulary and options of the AI Declaration Format.
+Approximately 20 participants attended this 90-minute session on documenting AI contributions to the software development process. The speaker first highlighted the growing importance of AI provenance, referring to GitHub's report of 17 million pull requests opened by AI agents in March 2026 \cite{daigle2026github}. At the same time, according to the Stack Overflow Developer Survey 2025 \cite{stackoverflow2025}, a substantial proportion of developers (46%) actively distrust AI-generated outputs, with distrust being particularly pronounced among more experienced developers. In the context of research software, where software is an integral part of the scientific process, insufficient provenance information can undermine transparency, reproducibility, and scientific integrity. Furthermore, funding agencies, journals, publishers, and regulatory frameworks such as the EU AI Act may impose requirements regarding the disclosure of AI use. Reconstructing such information retrospectively can be challenging.
+
+The speaker introduced the AI Declaration Format\cite{aideclaration2026}, a machine-readable standard for documenting AI involvement in software development. The format is designed to support relevant disclosure and documentation obligations, including those arising from the EU AI Act, while capturing additional provenance information to enhance the transparency and reproducibility of the research process. The speaker introduced the individual fields of the `aidecl.yaml` file, after which participants created AI declarations in their own repositories using both the command-line interface (CLI)\cite{aidecl} and the web-based tool. The speaker also demonstrated how the declaration file can be automatically validated through continuous integration (CI) pipelines or pre-commit hooks.
+
+The second part of the session focused on Research Software Engineering agent skills\cite{diblen2026rseng}. The speaker explained how these skills differ from general software engineering agent skills by addressing the specific requirements of research software development. The underlying skill architecture was introduced, and participants installed and tested the skills in practice, including their use for maintaining AI declarations. The session concluded with a discussion of the vocabulary and configuration options of the AI Declaration Format, as well as the context budgeting of agent skills and their efficient integration into agentic workflows.
 
 #### A4: Vibe coding: A useful science tool (Till Korten, Helmholtz AI, Helmholtz-Zentrum Dresden-Rossendorf)
 
@@ -278,7 +280,7 @@ The session also included a demonstration of an AI-assisted feature development 
 > [!NOTE]
 > **TODO:** Add one or two sentences about how participants did in the session. I did not attend this session, so I cannot comment on this.
 
-#### B4: From code generation to control: Engineering reliable software with AI (Edwin Carreno and Maxim Scheremetjew, Scientific Software Center, Heidelberg University and Max-Planck Institute of Molecular Cell Biology and Genetics, Dresden)
+#### B4: From code generation to control: Engineering reliable software with AI (Edwin Carreno and Maxim Scheremetjew, Scientific Software Center, Heidelberg University and Max Planck Institute of Molecular Cell Biology and Genetics, Dresden)
 
 The 90-minute session was attended by approximately 15–20 participants, who engaged actively and raised numerous questions.
 
