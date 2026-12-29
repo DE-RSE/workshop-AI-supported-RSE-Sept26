@@ -353,7 +353,7 @@ Research software is also very heterogeneous, ranging from exploratory scripts a
 ## Working with AI agents (AG)
 
 - Providing structured and standardized content:
-  - **BP-AG1: Provide structured agent instructions** using global and project-specific `AGENTS.md` files and project-specific agent documentation (the latter maintained together with the code)
+  - **BP-AG1: Provide structured agent instructions** using global and project-specific `AGENTS.md` files and project-specific agent documentation (the latter two maintained together with the code)
   - **BP-AG2: Use skills and MCP to harness your AI agents** as structured procedures and procedural knowledge support provenance and reproducibility; these task-specific instructions and tools are maintained together with the code or in their own repo
   - **BP-AG3: Use clear, well structured, concise, and informative prompts** by stating the goal, the relevant context, the constraints and the expected output, as the agent otherwise fills the gaps with its own assumptions
 - Planning and control:
